@@ -1,0 +1,1505 @@
+date,region,account_id,scenario,amount
+2026-01-01,Central,6000,Actual,50087.0
+2026-01-01,Central,6100,Actual,11000
+2026-01-01,Central,6200,Actual,10218.0
+2026-01-01,Central,6300,Actual,4541.0
+2026-01-01,Central,6400,Actual,6479.0
+2026-01-01,London,4000,Actual,95147.0
+2026-01-01,London,4100,Actual,71462.0
+2026-01-01,London,4200,Actual,40092.0
+2026-01-01,London,5000,Actual,64505.0
+2026-01-01,London,5100,Actual,17243.0
+2026-01-01,London,5200,Actual,14529.0
+2026-01-01,London,5300,Actual,5025.0
+2026-01-01,London,6000,Actual,23198.0
+2026-01-01,London,6100,Actual,9000.0
+2026-01-01,Midlands,4000,Actual,42134.0
+2026-01-01,Midlands,4100,Actual,31380.0
+2026-01-01,Midlands,4200,Actual,18283.0
+2026-01-01,Midlands,5000,Actual,28696.0
+2026-01-01,Midlands,5100,Actual,7884.0
+2026-01-01,Midlands,5200,Actual,6510.0
+2026-01-01,Midlands,5300,Actual,2221.0
+2026-01-01,Midlands,6000,Actual,10436.0
+2026-01-01,Midlands,6100,Actual,4050.0
+2026-01-01,South East,4000,Actual,57814.0
+2026-01-01,South East,4100,Actual,42754.0
+2026-01-01,South East,4200,Actual,24304.0
+2026-01-01,South East,5000,Actual,38191.0
+2026-01-01,South East,5100,Actual,10796.0
+2026-01-01,South East,5200,Actual,8780.0
+2026-01-01,South East,5300,Actual,2975.0
+2026-01-01,South East,6000,Actual,13626.0
+2026-01-01,South East,6100,Actual,5400.0
+2026-02-01,Central,6000,Actual,49912.0
+2026-02-01,Central,6100,Actual,11000
+2026-02-01,Central,6200,Actual,10283.0
+2026-02-01,Central,6300,Actual,4918.0
+2026-02-01,Central,6400,Actual,6104.0
+2026-02-01,London,4000,Actual,100516.0
+2026-02-01,London,4100,Actual,73365.0
+2026-02-01,London,4200,Actual,41198.0
+2026-02-01,London,5000,Actual,66651.0
+2026-02-01,London,5100,Actual,18091.0
+2026-02-01,London,5200,Actual,14738.0
+2026-02-01,London,5300,Actual,4784.0
+2026-02-01,London,6000,Actual,23157.0
+2026-02-01,London,6100,Actual,9000.0
+2026-02-01,Midlands,4000,Actual,42898.0
+2026-02-01,Midlands,4100,Actual,33489.0
+2026-02-01,Midlands,4200,Actual,19063.0
+2026-02-01,Midlands,5000,Actual,30202.0
+2026-02-01,Midlands,5100,Actual,8347.0
+2026-02-01,Midlands,5200,Actual,6576.0
+2026-02-01,Midlands,5300,Actual,2298.0
+2026-02-01,Midlands,6000,Actual,10260.0
+2026-02-01,Midlands,6100,Actual,4050.0
+2026-02-01,South East,4000,Actual,57160.0
+2026-02-01,South East,4100,Actual,43800.0
+2026-02-01,South East,4200,Actual,25815.0
+2026-02-01,South East,5000,Actual,38314.0
+2026-02-01,South East,5100,Actual,10707.0
+2026-02-01,South East,5200,Actual,8727.0
+2026-02-01,South East,5300,Actual,2997.0
+2026-02-01,South East,6000,Actual,13929.0
+2026-02-01,South East,6100,Actual,5400.0
+2026-03-01,Central,6000,Actual,50678.0
+2026-03-01,Central,6100,Actual,11000
+2026-03-01,Central,6200,Actual,10403.0
+2026-03-01,Central,6300,Actual,4695.0
+2026-03-01,Central,6400,Actual,6627.0
+2026-03-01,London,4000,Actual,102523.0
+2026-03-01,London,4100,Actual,78869.0
+2026-03-01,London,4200,Actual,46417.0
+2026-03-01,London,5000,Actual,71590.0
+2026-03-01,London,5100,Actual,18628.0
+2026-03-01,London,5200,Actual,14193.0
+2026-03-01,London,5300,Actual,5650.0
+2026-03-01,London,6000,Actual,22930.0
+2026-03-01,London,6100,Actual,9000.0
+2026-03-01,Midlands,4000,Actual,46003.0
+2026-03-01,Midlands,4100,Actual,36410.0
+2026-03-01,Midlands,4200,Actual,20641.0
+2026-03-01,Midlands,5000,Actual,32375.0
+2026-03-01,Midlands,5100,Actual,8414.0
+2026-03-01,Midlands,5200,Actual,6510.0
+2026-03-01,Midlands,5300,Actual,2560.0
+2026-03-01,Midlands,6000,Actual,10207.0
+2026-03-01,Midlands,6100,Actual,4050.0
+2026-03-01,South East,4000,Actual,65400.0
+2026-03-01,South East,4100,Actual,48336.0
+2026-03-01,South East,4200,Actual,26986.0
+2026-03-01,South East,5000,Actual,44373.0
+2026-03-01,South East,5100,Actual,12065.0
+2026-03-01,South East,5200,Actual,8875.0
+2026-03-01,South East,5300,Actual,3319.0
+2026-03-01,South East,6000,Actual,13932.0
+2026-03-01,South East,6100,Actual,5400.0
+2026-04-01,Central,6000,Actual,50785.0
+2026-04-01,Central,6100,Actual,11000
+2026-04-01,Central,6200,Actual,10627.0
+2026-04-01,Central,6300,Actual,5084.0
+2026-04-01,Central,6400,Actual,6563.0
+2026-04-01,London,4000,Actual,104586.0
+2026-04-01,London,4100,Actual,79033.0
+2026-04-01,London,4200,Actual,43178.0
+2026-04-01,London,5000,Actual,70782.0
+2026-04-01,London,5100,Actual,19679.0
+2026-04-01,London,5200,Actual,14564.0
+2026-04-01,London,5300,Actual,4999.0
+2026-04-01,London,6000,Actual,23319.0
+2026-04-01,London,6100,Actual,9000.0
+2026-04-01,Midlands,4000,Actual,40479.0
+2026-04-01,Midlands,4100,Actual,35120.0
+2026-04-01,Midlands,4200,Actual,20314.0
+2026-04-01,Midlands,5000,Actual,29956.0
+2026-04-01,Midlands,5100,Actual,8209.0
+2026-04-01,Midlands,5200,Actual,6561.0
+2026-04-01,Midlands,5300,Actual,2453.0
+2026-04-01,Midlands,6000,Actual,10455.0
+2026-04-01,Midlands,6100,Actual,4050.0
+2026-04-01,South East,4000,Actual,61867.0
+2026-04-01,South East,4100,Actual,44509.0
+2026-04-01,South East,4200,Actual,26254.0
+2026-04-01,South East,5000,Actual,41495.0
+2026-04-01,South East,5100,Actual,11206.0
+2026-04-01,South East,5200,Actual,8859.0
+2026-04-01,South East,5300,Actual,3021.0
+2026-04-01,South East,6000,Actual,14035.0
+2026-04-01,South East,6100,Actual,5400.0
+2026-05-01,Central,6000,Actual,49542.0
+2026-05-01,Central,6100,Actual,11000
+2026-05-01,Central,6200,Actual,10339.0
+2026-05-01,Central,6300,Actual,4541.0
+2026-05-01,Central,6400,Actual,6622.0
+2026-05-01,London,4000,Actual,105263.0
+2026-05-01,London,4100,Actual,77670.0
+2026-05-01,London,4200,Actual,44785.0
+2026-05-01,London,5000,Actual,72351.0
+2026-05-01,London,5100,Actual,19226.0
+2026-05-01,London,5200,Actual,14616.0
+2026-05-01,London,5300,Actual,5769.0
+2026-05-01,London,6000,Actual,22508.0
+2026-05-01,London,6100,Actual,9000.0
+2026-05-01,Midlands,4000,Actual,41551.0
+2026-05-01,Midlands,4100,Actual,35192.0
+2026-05-01,Midlands,4200,Actual,20046.0
+2026-05-01,Midlands,5000,Actual,29927.0
+2026-05-01,Midlands,5100,Actual,7778.0
+2026-05-01,Midlands,5200,Actual,6520.0
+2026-05-01,Midlands,5300,Actual,2503.0
+2026-05-01,Midlands,6000,Actual,10274.0
+2026-05-01,Midlands,6100,Actual,4050.0
+2026-05-01,South East,4000,Actual,64229.0
+2026-05-01,South East,4100,Actual,47508.0
+2026-05-01,South East,4200,Actual,27040.0
+2026-05-01,South East,5000,Actual,43245.0
+2026-05-01,South East,5100,Actual,11951.0
+2026-05-01,South East,5200,Actual,8761.0
+2026-05-01,South East,5300,Actual,3177.0
+2026-05-01,South East,6000,Actual,14197.0
+2026-05-01,South East,6100,Actual,5400.0
+2026-06-01,Central,6000,Actual,51038.0
+2026-06-01,Central,6100,Actual,11000
+2026-06-01,Central,6200,Actual,10684.0
+2026-06-01,Central,6300,Actual,4960.0
+2026-06-01,Central,6400,Actual,6317.0
+2026-06-01,London,4000,Actual,109304.0
+2026-06-01,London,4100,Actual,73142.0
+2026-06-01,London,4200,Actual,71700.0
+2026-06-01,London,5000,Actual,74726.0
+2026-06-01,London,5100,Actual,21898.0
+2026-06-01,London,5200,Actual,14343.0
+2026-06-01,London,5300,Actual,8665.0
+2026-06-01,London,6000,Actual,23376.0
+2026-06-01,London,6100,Actual,9000.0
+2026-06-01,Midlands,4000,Actual,43098.0
+2026-06-01,Midlands,4100,Actual,35046.0
+2026-06-01,Midlands,4200,Actual,20227.0
+2026-06-01,Midlands,5000,Actual,30855.0
+2026-06-01,Midlands,5100,Actual,8399.0
+2026-06-01,Midlands,5200,Actual,6594.0
+2026-06-01,Midlands,5300,Actual,2279.0
+2026-06-01,Midlands,6000,Actual,10238.0
+2026-06-01,Midlands,6100,Actual,4050.0
+2026-06-01,South East,4000,Actual,64145.0
+2026-06-01,South East,4100,Actual,47977.0
+2026-06-01,South East,4200,Actual,26975.0
+2026-06-01,South East,5000,Actual,43566.0
+2026-06-01,South East,5100,Actual,12186.0
+2026-06-01,South East,5200,Actual,8828.0
+2026-06-01,South East,5300,Actual,3199.0
+2026-06-01,South East,6000,Actual,14241.0
+2026-06-01,South East,6100,Actual,5400.0
+2026-07-01,Central,6000,Actual,50560.0
+2026-07-01,Central,6100,Actual,11000
+2026-07-01,Central,6200,Actual,10258.0
+2026-07-01,Central,6300,Actual,8396.0
+2026-07-01,Central,6400,Actual,6662.0
+2026-07-01,London,4000,Actual,104275.0
+2026-07-01,London,4100,Actual,74642.0
+2026-07-01,London,4200,Actual,70224.0
+2026-07-01,London,5000,Actual,76437.0
+2026-07-01,London,5100,Actual,25376.0
+2026-07-01,London,5200,Actual,14787.0
+2026-07-01,London,5300,Actual,8760.0
+2026-07-01,London,6000,Actual,23059.0
+2026-07-01,London,6100,Actual,9000.0
+2026-07-01,Midlands,4000,Actual,42791.0
+2026-07-01,Midlands,4100,Actual,34418.0
+2026-07-01,Midlands,4200,Actual,19389.0
+2026-07-01,Midlands,5000,Actual,30536.0
+2026-07-01,Midlands,5100,Actual,10040.0
+2026-07-01,Midlands,5200,Actual,6560.0
+2026-07-01,Midlands,5300,Actual,2459.0
+2026-07-01,Midlands,6000,Actual,10368.0
+2026-07-01,Midlands,6100,Actual,4050.0
+2026-07-01,South East,4000,Actual,64763.0
+2026-07-01,South East,4100,Actual,45988.0
+2026-07-01,South East,4200,Actual,25945.0
+2026-07-01,South East,5000,Actual,43335.0
+2026-07-01,South East,5100,Actual,14292.0
+2026-07-01,South East,5200,Actual,8867.0
+2026-07-01,South East,5300,Actual,2986.0
+2026-07-01,South East,6000,Actual,14017.0
+2026-07-01,South East,6100,Actual,5400.0
+2026-08-01,Central,6000,Actual,50404.0
+2026-08-01,Central,6100,Actual,11000
+2026-08-01,Central,6200,Actual,10702.0
+2026-08-01,Central,6300,Actual,8470.0
+2026-08-01,Central,6400,Actual,6270.0
+2026-08-01,London,4000,Actual,100213.0
+2026-08-01,London,4100,Actual,76140.0
+2026-08-01,London,4200,Actual,67009.0
+2026-08-01,London,5000,Actual,74123.0
+2026-08-01,London,5100,Actual,25989.0
+2026-08-01,London,5200,Actual,14794.0
+2026-08-01,London,5300,Actual,7825.0
+2026-08-01,London,6000,Actual,23303.0
+2026-08-01,London,6100,Actual,9000.0
+2026-08-01,Midlands,4000,Actual,41380.0
+2026-08-01,Midlands,4100,Actual,33200.0
+2026-08-01,Midlands,4200,Actual,19202.0
+2026-08-01,Midlands,5000,Actual,29578.0
+2026-08-01,Midlands,5100,Actual,9687.0
+2026-08-01,Midlands,5200,Actual,6469.0
+2026-08-01,Midlands,5300,Actual,2253.0
+2026-08-01,Midlands,6000,Actual,10507.0
+2026-08-01,Midlands,6100,Actual,4050.0
+2026-08-01,South East,4000,Actual,58384.0
+2026-08-01,South East,4100,Actual,42048.0
+2026-08-01,South East,4200,Actual,25942.0
+2026-08-01,South East,5000,Actual,38741.0
+2026-08-01,South East,5100,Actual,13102.0
+2026-08-01,South East,5200,Actual,8719.0
+2026-08-01,South East,5300,Actual,3109.0
+2026-08-01,South East,6000,Actual,13778.0
+2026-08-01,South East,6100,Actual,5400.0
+2026-09-01,Central,6000,Actual,50250.0
+2026-09-01,Central,6100,Actual,11000
+2026-09-01,Central,6200,Actual,10303.0
+2026-09-01,Central,6300,Actual,9215.0
+2026-09-01,Central,6400,Actual,6157.0
+2026-09-01,London,4000,Actual,104285.0
+2026-09-01,London,4100,Actual,78691.0
+2026-09-01,London,4200,Actual,72327.0
+2026-09-01,London,5000,Actual,75608.0
+2026-09-01,London,5100,Actual,25997.0
+2026-09-01,London,5200,Actual,14448.0
+2026-09-01,London,5300,Actual,8147.0
+2026-09-01,London,6000,Actual,23073.0
+2026-09-01,London,6100,Actual,9000.0
+2026-09-01,Midlands,4000,Actual,43290.0
+2026-09-01,Midlands,4100,Actual,35573.0
+2026-09-01,Midlands,4200,Actual,20964.0
+2026-09-01,Midlands,5000,Actual,31242.0
+2026-09-01,Midlands,5100,Actual,10490.0
+2026-09-01,Midlands,5200,Actual,6573.0
+2026-09-01,Midlands,5300,Actual,2650.0
+2026-09-01,Midlands,6000,Actual,10464.0
+2026-09-01,Midlands,6100,Actual,4050.0
+2026-09-01,South East,4000,Actual,65710.0
+2026-09-01,South East,4100,Actual,45150.0
+2026-09-01,South East,4200,Actual,27642.0
+2026-09-01,South East,5000,Actual,43072.0
+2026-09-01,South East,5100,Actual,13805.0
+2026-09-01,South East,5200,Actual,8799.0
+2026-09-01,South East,5300,Actual,3280.0
+2026-09-01,South East,6000,Actual,13551.0
+2026-09-01,South East,6100,Actual,5400.0
+2026-10-01,Central,6000,Actual,49420.0
+2026-10-01,Central,6100,Actual,11000
+2026-10-01,Central,6200,Actual,10774.0
+2026-10-01,Central,6300,Actual,12378.0
+2026-10-01,Central,6400,Actual,6363.0
+2026-10-01,London,4000,Actual,113030.0
+2026-10-01,London,4100,Actual,87308.0
+2026-10-01,London,4200,Actual,70369.0
+2026-10-01,London,5000,Actual,82656.0
+2026-10-01,London,5100,Actual,26744.0
+2026-10-01,London,5200,Actual,14542.0
+2026-10-01,London,5300,Actual,8634.0
+2026-10-01,London,6000,Actual,23308.0
+2026-10-01,London,6100,Actual,9000.0
+2026-10-01,Midlands,4000,Actual,43298.0
+2026-10-01,Midlands,4100,Actual,36265.0
+2026-10-01,Midlands,4200,Actual,22579.0
+2026-10-01,Midlands,5000,Actual,31934.0
+2026-10-01,Midlands,5100,Actual,9848.0
+2026-10-01,Midlands,5200,Actual,6382.0
+2026-10-01,Midlands,5300,Actual,2777.0
+2026-10-01,Midlands,6000,Actual,10445.0
+2026-10-01,Midlands,6100,Actual,4050.0
+2026-10-01,South East,4000,Actual,66883.0
+2026-10-01,South East,4100,Actual,49754.0
+2026-10-01,South East,4200,Actual,28806.0
+2026-10-01,South East,5000,Actual,45503.0
+2026-10-01,South East,5100,Actual,13792.0
+2026-10-01,South East,5200,Actual,8647.0
+2026-10-01,South East,5300,Actual,3407.0
+2026-10-01,South East,6000,Actual,13984.0
+2026-10-01,South East,6100,Actual,5400.0
+2026-11-01,Central,6000,Actual,50425.0
+2026-11-01,Central,6100,Actual,11000
+2026-11-01,Central,6200,Actual,10191.0
+2026-11-01,Central,6300,Actual,11799.0
+2026-11-01,Central,6400,Actual,6500.0
+2026-11-01,London,4000,Actual,134110.0
+2026-11-01,London,4100,Actual,99974.0
+2026-11-01,London,4200,Actual,76863.0
+2026-11-01,London,5000,Actual,93842.0
+2026-11-01,London,5100,Actual,29775.0
+2026-11-01,London,5200,Actual,14587.0
+2026-11-01,London,5300,Actual,12253.0
+2026-11-01,London,6000,Actual,22875.0
+2026-11-01,London,6100,Actual,9000.0
+2026-11-01,Midlands,4000,Actual,48628.0
+2026-11-01,Midlands,4100,Actual,42237.0
+2026-11-01,Midlands,4200,Actual,24559.0
+2026-11-01,Midlands,5000,Actual,35849.0
+2026-11-01,Midlands,5100,Actual,10828.0
+2026-11-01,Midlands,5200,Actual,6544.0
+2026-11-01,Midlands,5300,Actual,4052.0
+2026-11-01,Midlands,6000,Actual,10434.0
+2026-11-01,Midlands,6100,Actual,4050.0
+2026-11-01,South East,4000,Actual,79905.0
+2026-11-01,South East,4100,Actual,55675.0
+2026-11-01,South East,4200,Actual,31691.0
+2026-11-01,South East,5000,Actual,54119.0
+2026-11-01,South East,5100,Actual,16239.0
+2026-11-01,South East,5200,Actual,8895.0
+2026-11-01,South East,5300,Actual,5300.0
+2026-11-01,South East,6000,Actual,13739.0
+2026-11-01,South East,6100,Actual,5400.0
+2026-01-01,Central,6000,Budget,50400.0
+2026-01-01,Central,6100,Budget,11000
+2026-01-01,Central,6200,Budget,10450.0
+2026-01-01,Central,6300,Budget,8400.0
+2026-01-01,Central,6400,Budget,6500
+2026-01-01,London,4000,Budget,95760.0
+2026-01-01,London,4100,Budget,70560.0
+2026-01-01,London,4200,Budget,40320.0
+2026-01-01,London,5000,Budget,64814.0
+2026-01-01,London,5100,Budget,17564.0
+2026-01-01,London,5200,Budget,14560.0
+2026-01-01,London,5300,Budget,4838.0
+2026-01-01,London,6000,Budget,23100.0
+2026-01-01,London,6100,Budget,9000.0
+2026-01-01,Midlands,4000,Budget,43092.0
+2026-01-01,Midlands,4100,Budget,31752.0
+2026-01-01,Midlands,4200,Budget,18144.0
+2026-01-01,Midlands,5000,Budget,29166.0
+2026-01-01,Midlands,5100,Budget,7904.0
+2026-01-01,Midlands,5200,Budget,6552.0
+2026-01-01,Midlands,5300,Budget,2177.0
+2026-01-01,Midlands,6000,Budget,10395.0
+2026-01-01,Midlands,6100,Budget,4050.0
+2026-01-01,South East,4000,Budget,57456.0
+2026-01-01,South East,4100,Budget,42336.0
+2026-01-01,South East,4200,Budget,24192.0
+2026-01-01,South East,5000,Budget,38889.0
+2026-01-01,South East,5100,Budget,10539.0
+2026-01-01,South East,5200,Budget,8736.0
+2026-01-01,South East,5300,Budget,2903.0
+2026-01-01,South East,6000,Budget,13860.0
+2026-01-01,South East,6100,Budget,5400.0
+2026-02-01,Central,6000,Budget,50400.0
+2026-02-01,Central,6100,Budget,11000
+2026-02-01,Central,6200,Budget,10450.0
+2026-02-01,Central,6300,Budget,8400.0
+2026-02-01,Central,6400,Budget,6500
+2026-02-01,London,4000,Budget,98952.0
+2026-02-01,London,4100,Budget,72912.0
+2026-02-01,London,4200,Budget,41664.0
+2026-02-01,London,5000,Budget,66975.0
+2026-02-01,London,5100,Budget,18150.0
+2026-02-01,London,5200,Budget,14560.0
+2026-02-01,London,5300,Budget,5000.0
+2026-02-01,London,6000,Budget,23100.0
+2026-02-01,London,6100,Budget,9000.0
+2026-02-01,Midlands,4000,Budget,44528.0
+2026-02-01,Midlands,4100,Budget,32810.0
+2026-02-01,Midlands,4200,Budget,18749.0
+2026-02-01,Midlands,5000,Budget,30138.0
+2026-02-01,Midlands,5100,Budget,8167.0
+2026-02-01,Midlands,5200,Budget,6552.0
+2026-02-01,Midlands,5300,Budget,2250.0
+2026-02-01,Midlands,6000,Budget,10395.0
+2026-02-01,Midlands,6100,Budget,4050.0
+2026-02-01,South East,4000,Budget,59371.0
+2026-02-01,South East,4100,Budget,43747.0
+2026-02-01,South East,4200,Budget,24998.0
+2026-02-01,South East,5000,Budget,40185.0
+2026-02-01,South East,5100,Budget,10890.0
+2026-02-01,South East,5200,Budget,8736.0
+2026-02-01,South East,5300,Budget,3000.0
+2026-02-01,South East,6000,Budget,13860.0
+2026-02-01,South East,6100,Budget,5400.0
+2026-03-01,Central,6000,Budget,50400.0
+2026-03-01,Central,6100,Budget,11000
+2026-03-01,Central,6200,Budget,10450.0
+2026-03-01,Central,6300,Budget,8400.0
+2026-03-01,Central,6400,Budget,6500
+2026-03-01,London,4000,Budget,106400.0
+2026-03-01,London,4100,Budget,78400.0
+2026-03-01,London,4200,Budget,44800.0
+2026-03-01,London,5000,Budget,72016.0
+2026-03-01,London,5100,Budget,19516.0
+2026-03-01,London,5200,Budget,14560.0
+2026-03-01,London,5300,Budget,5376.0
+2026-03-01,London,6000,Budget,23100.0
+2026-03-01,London,6100,Budget,9000.0
+2026-03-01,Midlands,4000,Budget,47880.0
+2026-03-01,Midlands,4100,Budget,35280.0
+2026-03-01,Midlands,4200,Budget,20160.0
+2026-03-01,Midlands,5000,Budget,32407.0
+2026-03-01,Midlands,5100,Budget,8782.0
+2026-03-01,Midlands,5200,Budget,6552.0
+2026-03-01,Midlands,5300,Budget,2419.0
+2026-03-01,Midlands,6000,Budget,10395.0
+2026-03-01,Midlands,6100,Budget,4050.0
+2026-03-01,South East,4000,Budget,63840.0
+2026-03-01,South East,4100,Budget,47040.0
+2026-03-01,South East,4200,Budget,26880.0
+2026-03-01,South East,5000,Budget,43210.0
+2026-03-01,South East,5100,Budget,11710.0
+2026-03-01,South East,5200,Budget,8736.0
+2026-03-01,South East,5300,Budget,3226.0
+2026-03-01,South East,6000,Budget,13860.0
+2026-03-01,South East,6100,Budget,5400.0
+2026-04-01,Central,6000,Budget,50400.0
+2026-04-01,Central,6100,Budget,11000
+2026-04-01,Central,6200,Budget,10450.0
+2026-04-01,Central,6300,Budget,8400.0
+2026-04-01,Central,6400,Budget,6500
+2026-04-01,London,4000,Budget,104272.0
+2026-04-01,London,4100,Budget,76832.0
+2026-04-01,London,4200,Budget,43904.0
+2026-04-01,London,5000,Budget,70576.0
+2026-04-01,London,5100,Budget,19126.0
+2026-04-01,London,5200,Budget,14560.0
+2026-04-01,London,5300,Budget,5268.0
+2026-04-01,London,6000,Budget,23100.0
+2026-04-01,London,6100,Budget,9000.0
+2026-04-01,Midlands,4000,Budget,46922.0
+2026-04-01,Midlands,4100,Budget,34574.0
+2026-04-01,Midlands,4200,Budget,19757.0
+2026-04-01,Midlands,5000,Budget,31759.0
+2026-04-01,Midlands,5100,Budget,8607.0
+2026-04-01,Midlands,5200,Budget,6552.0
+2026-04-01,Midlands,5300,Budget,2371.0
+2026-04-01,Midlands,6000,Budget,10395.0
+2026-04-01,Midlands,6100,Budget,4050.0
+2026-04-01,South East,4000,Budget,62563.0
+2026-04-01,South East,4100,Budget,46099.0
+2026-04-01,South East,4200,Budget,26342.0
+2026-04-01,South East,5000,Budget,42345.0
+2026-04-01,South East,5100,Budget,11475.0
+2026-04-01,South East,5200,Budget,8736.0
+2026-04-01,South East,5300,Budget,3161.0
+2026-04-01,South East,6000,Budget,13860.0
+2026-04-01,South East,6100,Budget,5400.0
+2026-05-01,Central,6000,Budget,50400.0
+2026-05-01,Central,6100,Budget,11000
+2026-05-01,Central,6200,Budget,10450.0
+2026-05-01,Central,6300,Budget,8400.0
+2026-05-01,Central,6400,Budget,6500
+2026-05-01,London,4000,Budget,106400.0
+2026-05-01,London,4100,Budget,78400.0
+2026-05-01,London,4200,Budget,44800.0
+2026-05-01,London,5000,Budget,72016.0
+2026-05-01,London,5100,Budget,19516.0
+2026-05-01,London,5200,Budget,14560.0
+2026-05-01,London,5300,Budget,5376.0
+2026-05-01,London,6000,Budget,23100.0
+2026-05-01,London,6100,Budget,9000.0
+2026-05-01,Midlands,4000,Budget,47880.0
+2026-05-01,Midlands,4100,Budget,35280.0
+2026-05-01,Midlands,4200,Budget,20160.0
+2026-05-01,Midlands,5000,Budget,32407.0
+2026-05-01,Midlands,5100,Budget,8782.0
+2026-05-01,Midlands,5200,Budget,6552.0
+2026-05-01,Midlands,5300,Budget,2419.0
+2026-05-01,Midlands,6000,Budget,10395.0
+2026-05-01,Midlands,6100,Budget,4050.0
+2026-05-01,South East,4000,Budget,63840.0
+2026-05-01,South East,4100,Budget,47040.0
+2026-05-01,South East,4200,Budget,26880.0
+2026-05-01,South East,5000,Budget,43210.0
+2026-05-01,South East,5100,Budget,11710.0
+2026-05-01,South East,5200,Budget,8736.0
+2026-05-01,South East,5300,Budget,3226.0
+2026-05-01,South East,6000,Budget,13860.0
+2026-05-01,South East,6100,Budget,5400.0
+2026-06-01,Central,6000,Budget,50400.0
+2026-06-01,Central,6100,Budget,11000
+2026-06-01,Central,6200,Budget,10450.0
+2026-06-01,Central,6300,Budget,8400.0
+2026-06-01,Central,6400,Budget,6500
+2026-06-01,London,4000,Budget,106400.0
+2026-06-01,London,4100,Budget,78400.0
+2026-06-01,London,4200,Budget,44800.0
+2026-06-01,London,5000,Budget,72016.0
+2026-06-01,London,5100,Budget,19516.0
+2026-06-01,London,5200,Budget,14560.0
+2026-06-01,London,5300,Budget,5376.0
+2026-06-01,London,6000,Budget,23100.0
+2026-06-01,London,6100,Budget,9000.0
+2026-06-01,Midlands,4000,Budget,47880.0
+2026-06-01,Midlands,4100,Budget,35280.0
+2026-06-01,Midlands,4200,Budget,20160.0
+2026-06-01,Midlands,5000,Budget,32407.0
+2026-06-01,Midlands,5100,Budget,8782.0
+2026-06-01,Midlands,5200,Budget,6552.0
+2026-06-01,Midlands,5300,Budget,2419.0
+2026-06-01,Midlands,6000,Budget,10395.0
+2026-06-01,Midlands,6100,Budget,4050.0
+2026-06-01,South East,4000,Budget,63840.0
+2026-06-01,South East,4100,Budget,47040.0
+2026-06-01,South East,4200,Budget,26880.0
+2026-06-01,South East,5000,Budget,43210.0
+2026-06-01,South East,5100,Budget,11710.0
+2026-06-01,South East,5200,Budget,8736.0
+2026-06-01,South East,5300,Budget,3226.0
+2026-06-01,South East,6000,Budget,13860.0
+2026-06-01,South East,6100,Budget,5400.0
+2026-07-01,Central,6000,Budget,50400.0
+2026-07-01,Central,6100,Budget,11000
+2026-07-01,Central,6200,Budget,10450.0
+2026-07-01,Central,6300,Budget,8400.0
+2026-07-01,Central,6400,Budget,6500
+2026-07-01,London,4000,Budget,104272.0
+2026-07-01,London,4100,Budget,76832.0
+2026-07-01,London,4200,Budget,43904.0
+2026-07-01,London,5000,Budget,70576.0
+2026-07-01,London,5100,Budget,19126.0
+2026-07-01,London,5200,Budget,14560.0
+2026-07-01,London,5300,Budget,5268.0
+2026-07-01,London,6000,Budget,23100.0
+2026-07-01,London,6100,Budget,9000.0
+2026-07-01,Midlands,4000,Budget,46922.0
+2026-07-01,Midlands,4100,Budget,34574.0
+2026-07-01,Midlands,4200,Budget,19757.0
+2026-07-01,Midlands,5000,Budget,31759.0
+2026-07-01,Midlands,5100,Budget,8607.0
+2026-07-01,Midlands,5200,Budget,6552.0
+2026-07-01,Midlands,5300,Budget,2371.0
+2026-07-01,Midlands,6000,Budget,10395.0
+2026-07-01,Midlands,6100,Budget,4050.0
+2026-07-01,South East,4000,Budget,62563.0
+2026-07-01,South East,4100,Budget,46099.0
+2026-07-01,South East,4200,Budget,26342.0
+2026-07-01,South East,5000,Budget,42345.0
+2026-07-01,South East,5100,Budget,11475.0
+2026-07-01,South East,5200,Budget,8736.0
+2026-07-01,South East,5300,Budget,3161.0
+2026-07-01,South East,6000,Budget,13860.0
+2026-07-01,South East,6100,Budget,5400.0
+2026-08-01,Central,6000,Budget,50400.0
+2026-08-01,Central,6100,Budget,11000
+2026-08-01,Central,6200,Budget,10450.0
+2026-08-01,Central,6300,Budget,8400.0
+2026-08-01,Central,6400,Budget,6500
+2026-08-01,London,4000,Budget,100016.0
+2026-08-01,London,4100,Budget,73696.0
+2026-08-01,London,4200,Budget,42112.0
+2026-08-01,London,5000,Budget,67695.0
+2026-08-01,London,5100,Budget,18345.0
+2026-08-01,London,5200,Budget,14560.0
+2026-08-01,London,5300,Budget,5053.0
+2026-08-01,London,6000,Budget,23100.0
+2026-08-01,London,6100,Budget,9000.0
+2026-08-01,Midlands,4000,Budget,45007.0
+2026-08-01,Midlands,4100,Budget,33163.0
+2026-08-01,Midlands,4200,Budget,18950.0
+2026-08-01,Midlands,5000,Budget,30463.0
+2026-08-01,Midlands,5100,Budget,8255.0
+2026-08-01,Midlands,5200,Budget,6552.0
+2026-08-01,Midlands,5300,Budget,2274.0
+2026-08-01,Midlands,6000,Budget,10395.0
+2026-08-01,Midlands,6100,Budget,4050.0
+2026-08-01,South East,4000,Budget,60010.0
+2026-08-01,South East,4100,Budget,44218.0
+2026-08-01,South East,4200,Budget,25267.0
+2026-08-01,South East,5000,Budget,40617.0
+2026-08-01,South East,5100,Budget,11007.0
+2026-08-01,South East,5200,Budget,8736.0
+2026-08-01,South East,5300,Budget,3032.0
+2026-08-01,South East,6000,Budget,13860.0
+2026-08-01,South East,6100,Budget,5400.0
+2026-09-01,Central,6000,Budget,50400.0
+2026-09-01,Central,6100,Budget,11000
+2026-09-01,Central,6200,Budget,10450.0
+2026-09-01,Central,6300,Budget,8400.0
+2026-09-01,Central,6400,Budget,6500
+2026-09-01,London,4000,Budget,108528.0
+2026-09-01,London,4100,Budget,79968.0
+2026-09-01,London,4200,Budget,45696.0
+2026-09-01,London,5000,Budget,73456.0
+2026-09-01,London,5100,Budget,19906.0
+2026-09-01,London,5200,Budget,14560.0
+2026-09-01,London,5300,Budget,5484.0
+2026-09-01,London,6000,Budget,23100.0
+2026-09-01,London,6100,Budget,9000.0
+2026-09-01,Midlands,4000,Budget,48838.0
+2026-09-01,Midlands,4100,Budget,35986.0
+2026-09-01,Midlands,4200,Budget,20563.0
+2026-09-01,Midlands,5000,Budget,33056.0
+2026-09-01,Midlands,5100,Budget,8958.0
+2026-09-01,Midlands,5200,Budget,6552.0
+2026-09-01,Midlands,5300,Budget,2468.0
+2026-09-01,Midlands,6000,Budget,10395.0
+2026-09-01,Midlands,6100,Budget,4050.0
+2026-09-01,South East,4000,Budget,65117.0
+2026-09-01,South East,4100,Budget,47981.0
+2026-09-01,South East,4200,Budget,27418.0
+2026-09-01,South East,5000,Budget,44074.0
+2026-09-01,South East,5100,Budget,11944.0
+2026-09-01,South East,5200,Budget,8736.0
+2026-09-01,South East,5300,Budget,3290.0
+2026-09-01,South East,6000,Budget,13860.0
+2026-09-01,South East,6100,Budget,5400.0
+2026-10-01,Central,6000,Budget,50400.0
+2026-10-01,Central,6100,Budget,11000
+2026-10-01,Central,6200,Budget,10450.0
+2026-10-01,Central,6300,Budget,8400.0
+2026-10-01,Central,6400,Budget,6500
+2026-10-01,London,4000,Budget,111720.0
+2026-10-01,London,4100,Budget,82320.0
+2026-10-01,London,4200,Budget,47040.0
+2026-10-01,London,5000,Budget,75617.0
+2026-10-01,London,5100,Budget,20492.0
+2026-10-01,London,5200,Budget,14560.0
+2026-10-01,London,5300,Budget,5645.0
+2026-10-01,London,6000,Budget,23100.0
+2026-10-01,London,6100,Budget,9000.0
+2026-10-01,Midlands,4000,Budget,50274.0
+2026-10-01,Midlands,4100,Budget,37044.0
+2026-10-01,Midlands,4200,Budget,21168.0
+2026-10-01,Midlands,5000,Budget,34028.0
+2026-10-01,Midlands,5100,Budget,9221.0
+2026-10-01,Midlands,5200,Budget,6552.0
+2026-10-01,Midlands,5300,Budget,2540.0
+2026-10-01,Midlands,6000,Budget,10395.0
+2026-10-01,Midlands,6100,Budget,4050.0
+2026-10-01,South East,4000,Budget,67032.0
+2026-10-01,South East,4100,Budget,49392.0
+2026-10-01,South East,4200,Budget,28224.0
+2026-10-01,South East,5000,Budget,45370.0
+2026-10-01,South East,5100,Budget,12295.0
+2026-10-01,South East,5200,Budget,8736.0
+2026-10-01,South East,5300,Budget,3387.0
+2026-10-01,South East,6000,Budget,13860.0
+2026-10-01,South East,6100,Budget,5400.0
+2026-11-01,Central,6000,Budget,50400.0
+2026-11-01,Central,6100,Budget,11000
+2026-11-01,Central,6200,Budget,10450.0
+2026-11-01,Central,6300,Budget,8400.0
+2026-11-01,Central,6400,Budget,6500
+2026-11-01,London,4000,Budget,129808.0
+2026-11-01,London,4100,Budget,95648.0
+2026-11-01,London,4200,Budget,54656.0
+2026-11-01,London,5000,Budget,87860.0
+2026-11-01,London,5100,Budget,23810.0
+2026-11-01,London,5200,Budget,14560.0
+2026-11-01,London,5300,Budget,8854.0
+2026-11-01,London,6000,Budget,23100.0
+2026-11-01,London,6100,Budget,9000.0
+2026-11-01,Midlands,4000,Budget,58414.0
+2026-11-01,Midlands,4100,Budget,43042.0
+2026-11-01,Midlands,4200,Budget,24595.0
+2026-11-01,Midlands,5000,Budget,39537.0
+2026-11-01,Midlands,5100,Budget,10714.0
+2026-11-01,Midlands,5200,Budget,6552.0
+2026-11-01,Midlands,5300,Budget,3984.0
+2026-11-01,Midlands,6000,Budget,10395.0
+2026-11-01,Midlands,6100,Budget,4050.0
+2026-11-01,South East,4000,Budget,77885.0
+2026-11-01,South East,4100,Budget,57389.0
+2026-11-01,South East,4200,Budget,32794.0
+2026-11-01,South East,5000,Budget,52716.0
+2026-11-01,South East,5100,Budget,14286.0
+2026-11-01,South East,5200,Budget,8736.0
+2026-11-01,South East,5300,Budget,5313.0
+2026-11-01,South East,6000,Budget,13860.0
+2026-11-01,South East,6100,Budget,5400.0
+2026-12-01,Central,6000,Budget,50400.0
+2026-12-01,Central,6100,Budget,11000
+2026-12-01,Central,6200,Budget,10450.0
+2026-12-01,Central,6300,Budget,8400.0
+2026-12-01,Central,6400,Budget,6500
+2026-12-01,London,4000,Budget,138320.0
+2026-12-01,London,4100,Budget,101920.0
+2026-12-01,London,4200,Budget,58240.0
+2026-12-01,London,5000,Budget,93621.0
+2026-12-01,London,5100,Budget,25371.0
+2026-12-01,London,5200,Budget,14560.0
+2026-12-01,London,5300,Budget,9435.0
+2026-12-01,London,6000,Budget,23100.0
+2026-12-01,London,6100,Budget,9000.0
+2026-12-01,Midlands,4000,Budget,62244.0
+2026-12-01,Midlands,4100,Budget,45864.0
+2026-12-01,Midlands,4200,Budget,26208.0
+2026-12-01,Midlands,5000,Budget,42129.0
+2026-12-01,Midlands,5100,Budget,11417.0
+2026-12-01,Midlands,5200,Budget,6552.0
+2026-12-01,Midlands,5300,Budget,4246.0
+2026-12-01,Midlands,6000,Budget,10395.0
+2026-12-01,Midlands,6100,Budget,4050.0
+2026-12-01,South East,4000,Budget,82992.0
+2026-12-01,South East,4100,Budget,61152.0
+2026-12-01,South East,4200,Budget,34944.0
+2026-12-01,South East,5000,Budget,56172.0
+2026-12-01,South East,5100,Budget,15222.0
+2026-12-01,South East,5200,Budget,8736.0
+2026-12-01,South East,5300,Budget,5661.0
+2026-12-01,South East,6000,Budget,13860.0
+2026-12-01,South East,6100,Budget,5400.0
+2026-01-01,Central,6000,Forecast,50087.0
+2026-01-01,Central,6100,Forecast,11000
+2026-01-01,Central,6200,Forecast,10218.0
+2026-01-01,Central,6300,Forecast,4541.0
+2026-01-01,Central,6400,Forecast,6479.0
+2026-01-01,London,4000,Forecast,95147.0
+2026-01-01,London,4100,Forecast,71462.0
+2026-01-01,London,4200,Forecast,40092.0
+2026-01-01,London,5000,Forecast,64505.0
+2026-01-01,London,5100,Forecast,17243.0
+2026-01-01,London,5200,Forecast,14529.0
+2026-01-01,London,5300,Forecast,5025.0
+2026-01-01,London,6000,Forecast,23198.0
+2026-01-01,London,6100,Forecast,9000.0
+2026-01-01,Midlands,4000,Forecast,42134.0
+2026-01-01,Midlands,4100,Forecast,31380.0
+2026-01-01,Midlands,4200,Forecast,18283.0
+2026-01-01,Midlands,5000,Forecast,28696.0
+2026-01-01,Midlands,5100,Forecast,7884.0
+2026-01-01,Midlands,5200,Forecast,6510.0
+2026-01-01,Midlands,5300,Forecast,2221.0
+2026-01-01,Midlands,6000,Forecast,10436.0
+2026-01-01,Midlands,6100,Forecast,4050.0
+2026-01-01,South East,4000,Forecast,57814.0
+2026-01-01,South East,4100,Forecast,42754.0
+2026-01-01,South East,4200,Forecast,24304.0
+2026-01-01,South East,5000,Forecast,38191.0
+2026-01-01,South East,5100,Forecast,10796.0
+2026-01-01,South East,5200,Forecast,8780.0
+2026-01-01,South East,5300,Forecast,2975.0
+2026-01-01,South East,6000,Forecast,13626.0
+2026-01-01,South East,6100,Forecast,5400.0
+2026-02-01,Central,6000,Forecast,49912.0
+2026-02-01,Central,6100,Forecast,11000
+2026-02-01,Central,6200,Forecast,10283.0
+2026-02-01,Central,6300,Forecast,4918.0
+2026-02-01,Central,6400,Forecast,6104.0
+2026-02-01,London,4000,Forecast,100516.0
+2026-02-01,London,4100,Forecast,73365.0
+2026-02-01,London,4200,Forecast,41198.0
+2026-02-01,London,5000,Forecast,66651.0
+2026-02-01,London,5100,Forecast,18091.0
+2026-02-01,London,5200,Forecast,14738.0
+2026-02-01,London,5300,Forecast,4784.0
+2026-02-01,London,6000,Forecast,23157.0
+2026-02-01,London,6100,Forecast,9000.0
+2026-02-01,Midlands,4000,Forecast,42898.0
+2026-02-01,Midlands,4100,Forecast,33489.0
+2026-02-01,Midlands,4200,Forecast,19063.0
+2026-02-01,Midlands,5000,Forecast,30202.0
+2026-02-01,Midlands,5100,Forecast,8347.0
+2026-02-01,Midlands,5200,Forecast,6576.0
+2026-02-01,Midlands,5300,Forecast,2298.0
+2026-02-01,Midlands,6000,Forecast,10260.0
+2026-02-01,Midlands,6100,Forecast,4050.0
+2026-02-01,South East,4000,Forecast,57160.0
+2026-02-01,South East,4100,Forecast,43800.0
+2026-02-01,South East,4200,Forecast,25815.0
+2026-02-01,South East,5000,Forecast,38314.0
+2026-02-01,South East,5100,Forecast,10707.0
+2026-02-01,South East,5200,Forecast,8727.0
+2026-02-01,South East,5300,Forecast,2997.0
+2026-02-01,South East,6000,Forecast,13929.0
+2026-02-01,South East,6100,Forecast,5400.0
+2026-03-01,Central,6000,Forecast,50678.0
+2026-03-01,Central,6100,Forecast,11000
+2026-03-01,Central,6200,Forecast,10403.0
+2026-03-01,Central,6300,Forecast,4695.0
+2026-03-01,Central,6400,Forecast,6627.0
+2026-03-01,London,4000,Forecast,102523.0
+2026-03-01,London,4100,Forecast,78869.0
+2026-03-01,London,4200,Forecast,46417.0
+2026-03-01,London,5000,Forecast,71590.0
+2026-03-01,London,5100,Forecast,18628.0
+2026-03-01,London,5200,Forecast,14193.0
+2026-03-01,London,5300,Forecast,5650.0
+2026-03-01,London,6000,Forecast,22930.0
+2026-03-01,London,6100,Forecast,9000.0
+2026-03-01,Midlands,4000,Forecast,46003.0
+2026-03-01,Midlands,4100,Forecast,36410.0
+2026-03-01,Midlands,4200,Forecast,20641.0
+2026-03-01,Midlands,5000,Forecast,32375.0
+2026-03-01,Midlands,5100,Forecast,8414.0
+2026-03-01,Midlands,5200,Forecast,6510.0
+2026-03-01,Midlands,5300,Forecast,2560.0
+2026-03-01,Midlands,6000,Forecast,10207.0
+2026-03-01,Midlands,6100,Forecast,4050.0
+2026-03-01,South East,4000,Forecast,65400.0
+2026-03-01,South East,4100,Forecast,48336.0
+2026-03-01,South East,4200,Forecast,26986.0
+2026-03-01,South East,5000,Forecast,44373.0
+2026-03-01,South East,5100,Forecast,12065.0
+2026-03-01,South East,5200,Forecast,8875.0
+2026-03-01,South East,5300,Forecast,3319.0
+2026-03-01,South East,6000,Forecast,13932.0
+2026-03-01,South East,6100,Forecast,5400.0
+2026-04-01,Central,6000,Forecast,50785.0
+2026-04-01,Central,6100,Forecast,11000
+2026-04-01,Central,6200,Forecast,10627.0
+2026-04-01,Central,6300,Forecast,5084.0
+2026-04-01,Central,6400,Forecast,6563.0
+2026-04-01,London,4000,Forecast,104586.0
+2026-04-01,London,4100,Forecast,79033.0
+2026-04-01,London,4200,Forecast,43178.0
+2026-04-01,London,5000,Forecast,70782.0
+2026-04-01,London,5100,Forecast,19679.0
+2026-04-01,London,5200,Forecast,14564.0
+2026-04-01,London,5300,Forecast,4999.0
+2026-04-01,London,6000,Forecast,23319.0
+2026-04-01,London,6100,Forecast,9000.0
+2026-04-01,Midlands,4000,Forecast,40479.0
+2026-04-01,Midlands,4100,Forecast,35120.0
+2026-04-01,Midlands,4200,Forecast,20314.0
+2026-04-01,Midlands,5000,Forecast,29956.0
+2026-04-01,Midlands,5100,Forecast,8209.0
+2026-04-01,Midlands,5200,Forecast,6561.0
+2026-04-01,Midlands,5300,Forecast,2453.0
+2026-04-01,Midlands,6000,Forecast,10455.0
+2026-04-01,Midlands,6100,Forecast,4050.0
+2026-04-01,South East,4000,Forecast,61867.0
+2026-04-01,South East,4100,Forecast,44509.0
+2026-04-01,South East,4200,Forecast,26254.0
+2026-04-01,South East,5000,Forecast,41495.0
+2026-04-01,South East,5100,Forecast,11206.0
+2026-04-01,South East,5200,Forecast,8859.0
+2026-04-01,South East,5300,Forecast,3021.0
+2026-04-01,South East,6000,Forecast,14035.0
+2026-04-01,South East,6100,Forecast,5400.0
+2026-05-01,Central,6000,Forecast,49542.0
+2026-05-01,Central,6100,Forecast,11000
+2026-05-01,Central,6200,Forecast,10339.0
+2026-05-01,Central,6300,Forecast,4541.0
+2026-05-01,Central,6400,Forecast,6622.0
+2026-05-01,London,4000,Forecast,105263.0
+2026-05-01,London,4100,Forecast,77670.0
+2026-05-01,London,4200,Forecast,44785.0
+2026-05-01,London,5000,Forecast,72351.0
+2026-05-01,London,5100,Forecast,19226.0
+2026-05-01,London,5200,Forecast,14616.0
+2026-05-01,London,5300,Forecast,5769.0
+2026-05-01,London,6000,Forecast,22508.0
+2026-05-01,London,6100,Forecast,9000.0
+2026-05-01,Midlands,4000,Forecast,41551.0
+2026-05-01,Midlands,4100,Forecast,35192.0
+2026-05-01,Midlands,4200,Forecast,20046.0
+2026-05-01,Midlands,5000,Forecast,29927.0
+2026-05-01,Midlands,5100,Forecast,7778.0
+2026-05-01,Midlands,5200,Forecast,6520.0
+2026-05-01,Midlands,5300,Forecast,2503.0
+2026-05-01,Midlands,6000,Forecast,10274.0
+2026-05-01,Midlands,6100,Forecast,4050.0
+2026-05-01,South East,4000,Forecast,64229.0
+2026-05-01,South East,4100,Forecast,47508.0
+2026-05-01,South East,4200,Forecast,27040.0
+2026-05-01,South East,5000,Forecast,43245.0
+2026-05-01,South East,5100,Forecast,11951.0
+2026-05-01,South East,5200,Forecast,8761.0
+2026-05-01,South East,5300,Forecast,3177.0
+2026-05-01,South East,6000,Forecast,14197.0
+2026-05-01,South East,6100,Forecast,5400.0
+2026-06-01,Central,6000,Forecast,51038.0
+2026-06-01,Central,6100,Forecast,11000
+2026-06-01,Central,6200,Forecast,10684.0
+2026-06-01,Central,6300,Forecast,4960.0
+2026-06-01,Central,6400,Forecast,6317.0
+2026-06-01,London,4000,Forecast,109304.0
+2026-06-01,London,4100,Forecast,73142.0
+2026-06-01,London,4200,Forecast,71700.0
+2026-06-01,London,5000,Forecast,74726.0
+2026-06-01,London,5100,Forecast,21898.0
+2026-06-01,London,5200,Forecast,14343.0
+2026-06-01,London,5300,Forecast,8665.0
+2026-06-01,London,6000,Forecast,23376.0
+2026-06-01,London,6100,Forecast,9000.0
+2026-06-01,Midlands,4000,Forecast,43098.0
+2026-06-01,Midlands,4100,Forecast,35046.0
+2026-06-01,Midlands,4200,Forecast,20227.0
+2026-06-01,Midlands,5000,Forecast,30855.0
+2026-06-01,Midlands,5100,Forecast,8399.0
+2026-06-01,Midlands,5200,Forecast,6594.0
+2026-06-01,Midlands,5300,Forecast,2279.0
+2026-06-01,Midlands,6000,Forecast,10238.0
+2026-06-01,Midlands,6100,Forecast,4050.0
+2026-06-01,South East,4000,Forecast,64145.0
+2026-06-01,South East,4100,Forecast,47977.0
+2026-06-01,South East,4200,Forecast,26975.0
+2026-06-01,South East,5000,Forecast,43566.0
+2026-06-01,South East,5100,Forecast,12186.0
+2026-06-01,South East,5200,Forecast,8828.0
+2026-06-01,South East,5300,Forecast,3199.0
+2026-06-01,South East,6000,Forecast,14241.0
+2026-06-01,South East,6100,Forecast,5400.0
+2026-07-01,Central,6000,Forecast,50560.0
+2026-07-01,Central,6100,Forecast,11000
+2026-07-01,Central,6200,Forecast,10258.0
+2026-07-01,Central,6300,Forecast,8396.0
+2026-07-01,Central,6400,Forecast,6662.0
+2026-07-01,London,4000,Forecast,104275.0
+2026-07-01,London,4100,Forecast,74642.0
+2026-07-01,London,4200,Forecast,70224.0
+2026-07-01,London,5000,Forecast,76437.0
+2026-07-01,London,5100,Forecast,25376.0
+2026-07-01,London,5200,Forecast,14787.0
+2026-07-01,London,5300,Forecast,8760.0
+2026-07-01,London,6000,Forecast,23059.0
+2026-07-01,London,6100,Forecast,9000.0
+2026-07-01,Midlands,4000,Forecast,42791.0
+2026-07-01,Midlands,4100,Forecast,34418.0
+2026-07-01,Midlands,4200,Forecast,19389.0
+2026-07-01,Midlands,5000,Forecast,30536.0
+2026-07-01,Midlands,5100,Forecast,10040.0
+2026-07-01,Midlands,5200,Forecast,6560.0
+2026-07-01,Midlands,5300,Forecast,2459.0
+2026-07-01,Midlands,6000,Forecast,10368.0
+2026-07-01,Midlands,6100,Forecast,4050.0
+2026-07-01,South East,4000,Forecast,64763.0
+2026-07-01,South East,4100,Forecast,45988.0
+2026-07-01,South East,4200,Forecast,25945.0
+2026-07-01,South East,5000,Forecast,43335.0
+2026-07-01,South East,5100,Forecast,14292.0
+2026-07-01,South East,5200,Forecast,8867.0
+2026-07-01,South East,5300,Forecast,2986.0
+2026-07-01,South East,6000,Forecast,14017.0
+2026-07-01,South East,6100,Forecast,5400.0
+2026-08-01,Central,6000,Forecast,50404.0
+2026-08-01,Central,6100,Forecast,11000
+2026-08-01,Central,6200,Forecast,10702.0
+2026-08-01,Central,6300,Forecast,8470.0
+2026-08-01,Central,6400,Forecast,6270.0
+2026-08-01,London,4000,Forecast,100213.0
+2026-08-01,London,4100,Forecast,76140.0
+2026-08-01,London,4200,Forecast,67009.0
+2026-08-01,London,5000,Forecast,74123.0
+2026-08-01,London,5100,Forecast,25989.0
+2026-08-01,London,5200,Forecast,14794.0
+2026-08-01,London,5300,Forecast,7825.0
+2026-08-01,London,6000,Forecast,23303.0
+2026-08-01,London,6100,Forecast,9000.0
+2026-08-01,Midlands,4000,Forecast,41380.0
+2026-08-01,Midlands,4100,Forecast,33200.0
+2026-08-01,Midlands,4200,Forecast,19202.0
+2026-08-01,Midlands,5000,Forecast,29578.0
+2026-08-01,Midlands,5100,Forecast,9687.0
+2026-08-01,Midlands,5200,Forecast,6469.0
+2026-08-01,Midlands,5300,Forecast,2253.0
+2026-08-01,Midlands,6000,Forecast,10507.0
+2026-08-01,Midlands,6100,Forecast,4050.0
+2026-08-01,South East,4000,Forecast,58384.0
+2026-08-01,South East,4100,Forecast,42048.0
+2026-08-01,South East,4200,Forecast,25942.0
+2026-08-01,South East,5000,Forecast,38741.0
+2026-08-01,South East,5100,Forecast,13102.0
+2026-08-01,South East,5200,Forecast,8719.0
+2026-08-01,South East,5300,Forecast,3109.0
+2026-08-01,South East,6000,Forecast,13778.0
+2026-08-01,South East,6100,Forecast,5400.0
+2026-09-01,Central,6000,Forecast,50250.0
+2026-09-01,Central,6100,Forecast,11000
+2026-09-01,Central,6200,Forecast,10303.0
+2026-09-01,Central,6300,Forecast,9215.0
+2026-09-01,Central,6400,Forecast,6157.0
+2026-09-01,London,4000,Forecast,104285.0
+2026-09-01,London,4100,Forecast,78691.0
+2026-09-01,London,4200,Forecast,72327.0
+2026-09-01,London,5000,Forecast,75608.0
+2026-09-01,London,5100,Forecast,25997.0
+2026-09-01,London,5200,Forecast,14448.0
+2026-09-01,London,5300,Forecast,8147.0
+2026-09-01,London,6000,Forecast,23073.0
+2026-09-01,London,6100,Forecast,9000.0
+2026-09-01,Midlands,4000,Forecast,43290.0
+2026-09-01,Midlands,4100,Forecast,35573.0
+2026-09-01,Midlands,4200,Forecast,20964.0
+2026-09-01,Midlands,5000,Forecast,31242.0
+2026-09-01,Midlands,5100,Forecast,10490.0
+2026-09-01,Midlands,5200,Forecast,6573.0
+2026-09-01,Midlands,5300,Forecast,2650.0
+2026-09-01,Midlands,6000,Forecast,10464.0
+2026-09-01,Midlands,6100,Forecast,4050.0
+2026-09-01,South East,4000,Forecast,65710.0
+2026-09-01,South East,4100,Forecast,45150.0
+2026-09-01,South East,4200,Forecast,27642.0
+2026-09-01,South East,5000,Forecast,43072.0
+2026-09-01,South East,5100,Forecast,13805.0
+2026-09-01,South East,5200,Forecast,8799.0
+2026-09-01,South East,5300,Forecast,3280.0
+2026-09-01,South East,6000,Forecast,13551.0
+2026-09-01,South East,6100,Forecast,5400.0
+2026-10-01,Central,6000,Forecast,49420.0
+2026-10-01,Central,6100,Forecast,11000
+2026-10-01,Central,6200,Forecast,10774.0
+2026-10-01,Central,6300,Forecast,12378.0
+2026-10-01,Central,6400,Forecast,6363.0
+2026-10-01,London,4000,Forecast,113030.0
+2026-10-01,London,4100,Forecast,87308.0
+2026-10-01,London,4200,Forecast,70369.0
+2026-10-01,London,5000,Forecast,82656.0
+2026-10-01,London,5100,Forecast,26744.0
+2026-10-01,London,5200,Forecast,14542.0
+2026-10-01,London,5300,Forecast,8634.0
+2026-10-01,London,6000,Forecast,23308.0
+2026-10-01,London,6100,Forecast,9000.0
+2026-10-01,Midlands,4000,Forecast,43298.0
+2026-10-01,Midlands,4100,Forecast,36265.0
+2026-10-01,Midlands,4200,Forecast,22579.0
+2026-10-01,Midlands,5000,Forecast,31934.0
+2026-10-01,Midlands,5100,Forecast,9848.0
+2026-10-01,Midlands,5200,Forecast,6382.0
+2026-10-01,Midlands,5300,Forecast,2777.0
+2026-10-01,Midlands,6000,Forecast,10445.0
+2026-10-01,Midlands,6100,Forecast,4050.0
+2026-10-01,South East,4000,Forecast,66883.0
+2026-10-01,South East,4100,Forecast,49754.0
+2026-10-01,South East,4200,Forecast,28806.0
+2026-10-01,South East,5000,Forecast,45503.0
+2026-10-01,South East,5100,Forecast,13792.0
+2026-10-01,South East,5200,Forecast,8647.0
+2026-10-01,South East,5300,Forecast,3407.0
+2026-10-01,South East,6000,Forecast,13984.0
+2026-10-01,South East,6100,Forecast,5400.0
+2026-11-01,Central,6000,Forecast,50425.0
+2026-11-01,Central,6100,Forecast,11000
+2026-11-01,Central,6200,Forecast,10191.0
+2026-11-01,Central,6300,Forecast,11799.0
+2026-11-01,Central,6400,Forecast,6500.0
+2026-11-01,London,4000,Forecast,134110.0
+2026-11-01,London,4100,Forecast,99974.0
+2026-11-01,London,4200,Forecast,76863.0
+2026-11-01,London,5000,Forecast,93842.0
+2026-11-01,London,5100,Forecast,29775.0
+2026-11-01,London,5200,Forecast,14587.0
+2026-11-01,London,5300,Forecast,12253.0
+2026-11-01,London,6000,Forecast,22875.0
+2026-11-01,London,6100,Forecast,9000.0
+2026-11-01,Midlands,4000,Forecast,48628.0
+2026-11-01,Midlands,4100,Forecast,42237.0
+2026-11-01,Midlands,4200,Forecast,24559.0
+2026-11-01,Midlands,5000,Forecast,35849.0
+2026-11-01,Midlands,5100,Forecast,10828.0
+2026-11-01,Midlands,5200,Forecast,6544.0
+2026-11-01,Midlands,5300,Forecast,4052.0
+2026-11-01,Midlands,6000,Forecast,10434.0
+2026-11-01,Midlands,6100,Forecast,4050.0
+2026-11-01,South East,4000,Forecast,79905.0
+2026-11-01,South East,4100,Forecast,55675.0
+2026-11-01,South East,4200,Forecast,31691.0
+2026-11-01,South East,5000,Forecast,54119.0
+2026-11-01,South East,5100,Forecast,16239.0
+2026-11-01,South East,5200,Forecast,8895.0
+2026-11-01,South East,5300,Forecast,5300.0
+2026-11-01,South East,6000,Forecast,13739.0
+2026-11-01,South East,6100,Forecast,5400.0
+2026-12-01,Central,6000,Forecast,50985.0
+2026-12-01,Central,6100,Forecast,11000
+2026-12-01,Central,6200,Forecast,10460.0
+2026-12-01,Central,6300,Forecast,11094.0
+2026-12-01,Central,6400,Forecast,6519.0
+2026-12-01,London,4000,Forecast,138320.0
+2026-12-01,London,4100,Forecast,101920.0
+2026-12-01,London,4200,Forecast,83240.0
+2026-12-01,London,5000,Forecast,99336.0
+2026-12-01,London,5100,Forecast,30108.0
+2026-12-01,London,5200,Forecast,14707.0
+2026-12-01,London,5300,Forecast,13593.0
+2026-12-01,London,6000,Forecast,22733.0
+2026-12-01,London,6100,Forecast,9000.0
+2026-12-01,Midlands,4000,Forecast,54775.0
+2026-12-01,Midlands,4100,Forecast,45864.0
+2026-12-01,Midlands,4200,Forecast,26208.0
+2026-12-01,Midlands,5000,Forecast,39444.0
+2026-12-01,Midlands,5100,Forecast,11942.0
+2026-12-01,Midlands,5200,Forecast,6596.0
+2026-12-01,Midlands,5300,Forecast,4247.0
+2026-12-01,Midlands,6000,Forecast,10417.0
+2026-12-01,Midlands,6100,Forecast,4050.0
+2026-12-01,South East,4000,Forecast,82992.0
+2026-12-01,South East,4100,Forecast,61152.0
+2026-12-01,South East,4200,Forecast,34944.0
+2026-12-01,South East,5000,Forecast,55421.0
+2026-12-01,South East,5100,Forecast,17486.0
+2026-12-01,South East,5200,Forecast,8677.0
+2026-12-01,South East,5300,Forecast,5624.0
+2026-12-01,South East,6000,Forecast,13899.0
+2026-12-01,South East,6100,Forecast,5400.0
+2026-01-01,Central,6000,Prior Year,47961.0
+2026-01-01,Central,6100,Prior Year,11000
+2026-01-01,Central,6200,Prior Year,9502.0
+2026-01-01,Central,6300,Prior Year,7172.0
+2026-01-01,Central,6400,Prior Year,6191.0
+2026-01-01,London,4000,Prior Year,86953.0
+2026-01-01,London,4100,Prior Year,62897.0
+2026-01-01,London,4200,Prior Year,35749.0
+2026-01-01,London,5000,Prior Year,57106.0
+2026-01-01,London,5100,Prior Year,16353.0
+2026-01-01,London,5200,Prior Year,14072.0
+2026-01-01,London,5300,Prior Year,4478.0
+2026-01-01,London,6000,Prior Year,21806.0
+2026-01-01,London,6100,Prior Year,9000.0
+2026-01-01,Midlands,4000,Prior Year,37749.0
+2026-01-01,Midlands,4100,Prior Year,27157.0
+2026-01-01,Midlands,4200,Prior Year,16215.0
+2026-01-01,Midlands,5000,Prior Year,25506.0
+2026-01-01,Midlands,5100,Prior Year,6983.0
+2026-01-01,Midlands,5200,Prior Year,6344.0
+2026-01-01,Midlands,5300,Prior Year,2063.0
+2026-01-01,Midlands,6000,Prior Year,10015.0
+2026-01-01,Midlands,6100,Prior Year,4050.0
+2026-01-01,South East,4000,Prior Year,48500.0
+2026-01-01,South East,4100,Prior Year,38685.0
+2026-01-01,South East,4200,Prior Year,22206.0
+2026-01-01,South East,5000,Prior Year,33064.0
+2026-01-01,South East,5100,Prior Year,9289.0
+2026-01-01,South East,5200,Prior Year,8453.0
+2026-01-01,South East,5300,Prior Year,2477.0
+2026-01-01,South East,6000,Prior Year,12959.0
+2026-01-01,South East,6100,Prior Year,5400.0
+2026-02-01,Central,6000,Prior Year,47821.0
+2026-02-01,Central,6100,Prior Year,11000
+2026-02-01,Central,6200,Prior Year,9289.0
+2026-02-01,Central,6300,Prior Year,6611.0
+2026-02-01,Central,6400,Prior Year,6477.0
+2026-02-01,London,4000,Prior Year,85070.0
+2026-02-01,London,4100,Prior Year,65055.0
+2026-02-01,London,4200,Prior Year,36977.0
+2026-02-01,London,5000,Prior Year,58226.0
+2026-02-01,London,5100,Prior Year,15884.0
+2026-02-01,London,5200,Prior Year,13894.0
+2026-02-01,London,5300,Prior Year,4562.0
+2026-02-01,London,6000,Prior Year,22078.0
+2026-02-01,London,6100,Prior Year,9000.0
+2026-02-01,Midlands,4000,Prior Year,39459.0
+2026-02-01,Midlands,4100,Prior Year,29019.0
+2026-02-01,Midlands,4200,Prior Year,16971.0
+2026-02-01,Midlands,5000,Prior Year,27000.0
+2026-02-01,Midlands,5100,Prior Year,7258.0
+2026-02-01,Midlands,5200,Prior Year,6246.0
+2026-02-01,Midlands,5300,Prior Year,2025.0
+2026-02-01,Midlands,6000,Prior Year,9894.0
+2026-02-01,Midlands,6100,Prior Year,4050.0
+2026-02-01,South East,4000,Prior Year,51941.0
+2026-02-01,South East,4100,Prior Year,38856.0
+2026-02-01,South East,4200,Prior Year,20498.0
+2026-02-01,South East,5000,Prior Year,34568.0
+2026-02-01,South East,5100,Prior Year,9467.0
+2026-02-01,South East,5200,Prior Year,8274.0
+2026-02-01,South East,5300,Prior Year,2479.0
+2026-02-01,South East,6000,Prior Year,13219.0
+2026-02-01,South East,6100,Prior Year,5400.0
+2026-03-01,Central,6000,Prior Year,47612.0
+2026-03-01,Central,6100,Prior Year,11000
+2026-03-01,Central,6200,Prior Year,9574.0
+2026-03-01,Central,6300,Prior Year,7204.0
+2026-03-01,Central,6400,Prior Year,6638.0
+2026-03-01,London,4000,Prior Year,93600.0
+2026-03-01,London,4100,Prior Year,70221.0
+2026-03-01,London,4200,Prior Year,40628.0
+2026-03-01,London,5000,Prior Year,63551.0
+2026-03-01,London,5100,Prior Year,18186.0
+2026-03-01,London,5200,Prior Year,13955.0
+2026-03-01,London,5300,Prior Year,5090.0
+2026-03-01,London,6000,Prior Year,22027.0
+2026-03-01,London,6100,Prior Year,9000.0
+2026-03-01,Midlands,4000,Prior Year,43404.0
+2026-03-01,Midlands,4100,Prior Year,31353.0
+2026-03-01,Midlands,4200,Prior Year,18275.0
+2026-03-01,Midlands,5000,Prior Year,28717.0
+2026-03-01,Midlands,5100,Prior Year,8095.0
+2026-03-01,Midlands,5200,Prior Year,6236.0
+2026-03-01,Midlands,5300,Prior Year,2215.0
+2026-03-01,Midlands,6000,Prior Year,10110.0
+2026-03-01,Midlands,6100,Prior Year,4050.0
+2026-03-01,South East,4000,Prior Year,52937.0
+2026-03-01,South East,4100,Prior Year,41053.0
+2026-03-01,South East,4200,Prior Year,24178.0
+2026-03-01,South East,5000,Prior Year,37116.0
+2026-03-01,South East,5100,Prior Year,10514.0
+2026-03-01,South East,5200,Prior Year,8427.0
+2026-03-01,South East,5300,Prior Year,3050.0
+2026-03-01,South East,6000,Prior Year,13301.0
+2026-03-01,South East,6100,Prior Year,5400.0
+2026-04-01,Central,6000,Prior Year,47278.0
+2026-04-01,Central,6100,Prior Year,11000
+2026-04-01,Central,6200,Prior Year,9038.0
+2026-04-01,Central,6300,Prior Year,7412.0
+2026-04-01,Central,6400,Prior Year,6410.0
+2026-04-01,London,4000,Prior Year,90942.0
+2026-04-01,London,4100,Prior Year,72207.0
+2026-04-01,London,4200,Prior Year,41160.0
+2026-04-01,London,5000,Prior Year,63646.0
+2026-04-01,London,5100,Prior Year,17460.0
+2026-04-01,London,5200,Prior Year,13940.0
+2026-04-01,London,5300,Prior Year,5219.0
+2026-04-01,London,6000,Prior Year,21845.0
+2026-04-01,London,6100,Prior Year,9000.0
+2026-04-01,Midlands,4000,Prior Year,43809.0
+2026-04-01,Midlands,4100,Prior Year,31918.0
+2026-04-01,Midlands,4200,Prior Year,17365.0
+2026-04-01,Midlands,5000,Prior Year,30354.0
+2026-04-01,Midlands,5100,Prior Year,7913.0
+2026-04-01,Midlands,5200,Prior Year,6350.0
+2026-04-01,Midlands,5300,Prior Year,2030.0
+2026-04-01,Midlands,6000,Prior Year,9896.0
+2026-04-01,Midlands,6100,Prior Year,4050.0
+2026-04-01,South East,4000,Prior Year,55056.0
+2026-04-01,South East,4100,Prior Year,40303.0
+2026-04-01,South East,4200,Prior Year,24027.0
+2026-04-01,South East,5000,Prior Year,38084.0
+2026-04-01,South East,5100,Prior Year,10146.0
+2026-04-01,South East,5200,Prior Year,8343.0
+2026-04-01,South East,5300,Prior Year,2977.0
+2026-04-01,South East,6000,Prior Year,13193.0
+2026-04-01,South East,6100,Prior Year,5400.0
+2026-05-01,Central,6000,Prior Year,48074.0
+2026-05-01,Central,6100,Prior Year,11000
+2026-05-01,Central,6200,Prior Year,9616.0
+2026-05-01,Central,6300,Prior Year,6916.0
+2026-05-01,Central,6400,Prior Year,6571.0
+2026-05-01,London,4000,Prior Year,94827.0
+2026-05-01,London,4100,Prior Year,69343.0
+2026-05-01,London,4200,Prior Year,39855.0
+2026-05-01,London,5000,Prior Year,62966.0
+2026-05-01,London,5100,Prior Year,17350.0
+2026-05-01,London,5200,Prior Year,13799.0
+2026-05-01,London,5300,Prior Year,4769.0
+2026-05-01,London,6000,Prior Year,22068.0
+2026-05-01,London,6100,Prior Year,9000.0
+2026-05-01,Midlands,4000,Prior Year,41548.0
+2026-05-01,Midlands,4100,Prior Year,31166.0
+2026-05-01,Midlands,4200,Prior Year,18159.0
+2026-05-01,Midlands,5000,Prior Year,28626.0
+2026-05-01,Midlands,5100,Prior Year,7812.0
+2026-05-01,Midlands,5200,Prior Year,6432.0
+2026-05-01,Midlands,5300,Prior Year,2118.0
+2026-05-01,Midlands,6000,Prior Year,9901.0
+2026-05-01,Midlands,6100,Prior Year,4050.0
+2026-05-01,South East,4000,Prior Year,56604.0
+2026-05-01,South East,4100,Prior Year,40861.0
+2026-05-01,South East,4200,Prior Year,24115.0
+2026-05-01,South East,5000,Prior Year,37831.0
+2026-05-01,South East,5100,Prior Year,10658.0
+2026-05-01,South East,5200,Prior Year,8464.0
+2026-05-01,South East,5300,Prior Year,2880.0
+2026-05-01,South East,6000,Prior Year,13138.0
+2026-05-01,South East,6100,Prior Year,5400.0
+2026-06-01,Central,6000,Prior Year,47992.0
+2026-06-01,Central,6100,Prior Year,11000
+2026-06-01,Central,6200,Prior Year,9497.0
+2026-06-01,Central,6300,Prior Year,6378.0
+2026-06-01,Central,6400,Prior Year,6781.0
+2026-06-01,London,4000,Prior Year,95150.0
+2026-06-01,London,4100,Prior Year,71620.0
+2026-06-01,London,4200,Prior Year,37729.0
+2026-06-01,London,5000,Prior Year,63579.0
+2026-06-01,London,5100,Prior Year,17382.0
+2026-06-01,London,5200,Prior Year,13856.0
+2026-06-01,London,5300,Prior Year,4338.0
+2026-06-01,London,6000,Prior Year,22138.0
+2026-06-01,London,6100,Prior Year,9000.0
+2026-06-01,Midlands,4000,Prior Year,42622.0
+2026-06-01,Midlands,4100,Prior Year,32208.0
+2026-06-01,Midlands,4200,Prior Year,17526.0
+2026-06-01,Midlands,5000,Prior Year,29292.0
+2026-06-01,Midlands,5100,Prior Year,8143.0
+2026-06-01,Midlands,5200,Prior Year,6265.0
+2026-06-01,Midlands,5300,Prior Year,2115.0
+2026-06-01,Midlands,6000,Prior Year,9885.0
+2026-06-01,Midlands,6100,Prior Year,4050.0
+2026-06-01,South East,4000,Prior Year,58086.0
+2026-06-01,South East,4100,Prior Year,42940.0
+2026-06-01,South East,4200,Prior Year,24221.0
+2026-06-01,South East,5000,Prior Year,39614.0
+2026-06-01,South East,5100,Prior Year,10624.0
+2026-06-01,South East,5200,Prior Year,8282.0
+2026-06-01,South East,5300,Prior Year,2903.0
+2026-06-01,South East,6000,Prior Year,13260.0
+2026-06-01,South East,6100,Prior Year,5400.0
+2026-07-01,Central,6000,Prior Year,47944.0
+2026-07-01,Central,6100,Prior Year,11000
+2026-07-01,Central,6200,Prior Year,9475.0
+2026-07-01,Central,6300,Prior Year,6876.0
+2026-07-01,Central,6400,Prior Year,6705.0
+2026-07-01,London,4000,Prior Year,95612.0
+2026-07-01,London,4100,Prior Year,65000.0
+2026-07-01,London,4200,Prior Year,40075.0
+2026-07-01,London,5000,Prior Year,62922.0
+2026-07-01,London,5100,Prior Year,17211.0
+2026-07-01,London,5200,Prior Year,14051.0
+2026-07-01,London,5300,Prior Year,4521.0
+2026-07-01,London,6000,Prior Year,21953.0
+2026-07-01,London,6100,Prior Year,9000.0
+2026-07-01,Midlands,4000,Prior Year,41242.0
+2026-07-01,Midlands,4100,Prior Year,30246.0
+2026-07-01,Midlands,4200,Prior Year,17920.0
+2026-07-01,Midlands,5000,Prior Year,28202.0
+2026-07-01,Midlands,5100,Prior Year,7445.0
+2026-07-01,Midlands,5200,Prior Year,6226.0
+2026-07-01,Midlands,5300,Prior Year,2175.0
+2026-07-01,Midlands,6000,Prior Year,9924.0
+2026-07-01,Midlands,6100,Prior Year,4050.0
+2026-07-01,South East,4000,Prior Year,54897.0
+2026-07-01,South East,4100,Prior Year,39897.0
+2026-07-01,South East,4200,Prior Year,22561.0
+2026-07-01,South East,5000,Prior Year,36215.0
+2026-07-01,South East,5100,Prior Year,10042.0
+2026-07-01,South East,5200,Prior Year,8542.0
+2026-07-01,South East,5300,Prior Year,2754.0
+2026-07-01,South East,6000,Prior Year,13232.0
+2026-07-01,South East,6100,Prior Year,5400.0
+2026-08-01,Central,6000,Prior Year,48145.0
+2026-08-01,Central,6100,Prior Year,11000
+2026-08-01,Central,6200,Prior Year,9974.0
+2026-08-01,Central,6300,Prior Year,6760.0
+2026-08-01,Central,6400,Prior Year,6961.0
+2026-08-01,London,4000,Prior Year,93026.0
+2026-08-01,London,4100,Prior Year,65076.0
+2026-08-01,London,4200,Prior Year,38554.0
+2026-08-01,London,5000,Prior Year,61110.0
+2026-08-01,London,5100,Prior Year,16740.0
+2026-08-01,London,5200,Prior Year,14105.0
+2026-08-01,London,5300,Prior Year,4907.0
+2026-08-01,London,6000,Prior Year,21916.0
+2026-08-01,London,6100,Prior Year,9000.0
+2026-08-01,Midlands,4000,Prior Year,39523.0
+2026-08-01,Midlands,4100,Prior Year,30400.0
+2026-08-01,Midlands,4200,Prior Year,16781.0
+2026-08-01,Midlands,5000,Prior Year,26913.0
+2026-08-01,Midlands,5100,Prior Year,7440.0
+2026-08-01,Midlands,5200,Prior Year,6201.0
+2026-08-01,Midlands,5300,Prior Year,1959.0
+2026-08-01,Midlands,6000,Prior Year,9898.0
+2026-08-01,Midlands,6100,Prior Year,4050.0
+2026-08-01,South East,4000,Prior Year,53896.0
+2026-08-01,South East,4100,Prior Year,37706.0
+2026-08-01,South East,4200,Prior Year,22571.0
+2026-08-01,South East,5000,Prior Year,35492.0
+2026-08-01,South East,5100,Prior Year,9777.0
+2026-08-01,South East,5200,Prior Year,8305.0
+2026-08-01,South East,5300,Prior Year,2494.0
+2026-08-01,South East,6000,Prior Year,13205.0
+2026-08-01,South East,6100,Prior Year,5400.0
+2026-09-01,Central,6000,Prior Year,47917.0
+2026-09-01,Central,6100,Prior Year,11000
+2026-09-01,Central,6200,Prior Year,9761.0
+2026-09-01,Central,6300,Prior Year,7173.0
+2026-09-01,Central,6400,Prior Year,6472.0
+2026-09-01,London,4000,Prior Year,95028.0
+2026-09-01,London,4100,Prior Year,71437.0
+2026-09-01,London,4200,Prior Year,41012.0
+2026-09-01,London,5000,Prior Year,65921.0
+2026-09-01,London,5100,Prior Year,17199.0
+2026-09-01,London,5200,Prior Year,13706.0
+2026-09-01,London,5300,Prior Year,5041.0
+2026-09-01,London,6000,Prior Year,22175.0
+2026-09-01,London,6100,Prior Year,9000.0
+2026-09-01,Midlands,4000,Prior Year,44668.0
+2026-09-01,Midlands,4100,Prior Year,31771.0
+2026-09-01,Midlands,4200,Prior Year,18869.0
+2026-09-01,Midlands,5000,Prior Year,30868.0
+2026-09-01,Midlands,5100,Prior Year,8100.0
+2026-09-01,Midlands,5200,Prior Year,6284.0
+2026-09-01,Midlands,5300,Prior Year,2219.0
+2026-09-01,Midlands,6000,Prior Year,9817.0
+2026-09-01,Midlands,6100,Prior Year,4050.0
+2026-09-01,South East,4000,Prior Year,62728.0
+2026-09-01,South East,4100,Prior Year,43103.0
+2026-09-01,South East,4200,Prior Year,24666.0
+2026-09-01,South East,5000,Prior Year,41782.0
+2026-09-01,South East,5100,Prior Year,11174.0
+2026-09-01,South East,5200,Prior Year,8540.0
+2026-09-01,South East,5300,Prior Year,2813.0
+2026-09-01,South East,6000,Prior Year,13150.0
+2026-09-01,South East,6100,Prior Year,5400.0
+2026-10-01,Central,6000,Prior Year,47844.0
+2026-10-01,Central,6100,Prior Year,11000
+2026-10-01,Central,6200,Prior Year,9709.0
+2026-10-01,Central,6300,Prior Year,7587.0
+2026-10-01,Central,6400,Prior Year,6508.0
+2026-10-01,London,4000,Prior Year,101739.0
+2026-10-01,London,4100,Prior Year,73165.0
+2026-10-01,London,4200,Prior Year,40547.0
+2026-10-01,London,5000,Prior Year,69391.0
+2026-10-01,London,5100,Prior Year,18484.0
+2026-10-01,London,5200,Prior Year,13866.0
+2026-10-01,London,5300,Prior Year,5076.0
+2026-10-01,London,6000,Prior Year,22076.0
+2026-10-01,London,6100,Prior Year,9000.0
+2026-10-01,Midlands,4000,Prior Year,45360.0
+2026-10-01,Midlands,4100,Prior Year,33152.0
+2026-10-01,Midlands,4200,Prior Year,19283.0
+2026-10-01,Midlands,5000,Prior Year,30483.0
+2026-10-01,Midlands,5100,Prior Year,8307.0
+2026-10-01,Midlands,5200,Prior Year,6165.0
+2026-10-01,Midlands,5300,Prior Year,2275.0
+2026-10-01,Midlands,6000,Prior Year,9967.0
+2026-10-01,Midlands,6100,Prior Year,4050.0
+2026-10-01,South East,4000,Prior Year,62741.0
+2026-10-01,South East,4100,Prior Year,44541.0
+2026-10-01,South East,4200,Prior Year,25874.0
+2026-10-01,South East,5000,Prior Year,41985.0
+2026-10-01,South East,5100,Prior Year,11284.0
+2026-10-01,South East,5200,Prior Year,8270.0
+2026-10-01,South East,5300,Prior Year,3226.0
+2026-10-01,South East,6000,Prior Year,13204.0
+2026-10-01,South East,6100,Prior Year,5400.0
+2026-11-01,Central,6000,Prior Year,47384.0
+2026-11-01,Central,6100,Prior Year,11000
+2026-11-01,Central,6200,Prior Year,10210.0
+2026-11-01,Central,6300,Prior Year,7773.0
+2026-11-01,Central,6400,Prior Year,6113.0
+2026-11-01,London,4000,Prior Year,120166.0
+2026-11-01,London,4100,Prior Year,83580.0
+2026-11-01,London,4200,Prior Year,49104.0
+2026-11-01,London,5000,Prior Year,79483.0
+2026-11-01,London,5100,Prior Year,21542.0
+2026-11-01,London,5200,Prior Year,14158.0
+2026-11-01,London,5300,Prior Year,8715.0
+2026-11-01,London,6000,Prior Year,21854.0
+2026-11-01,London,6100,Prior Year,9000.0
+2026-11-01,Midlands,4000,Prior Year,51065.0
+2026-11-01,Midlands,4100,Prior Year,37789.0
+2026-11-01,Midlands,4200,Prior Year,21696.0
+2026-11-01,Midlands,5000,Prior Year,35093.0
+2026-11-01,Midlands,5100,Prior Year,9412.0
+2026-11-01,Midlands,5200,Prior Year,6275.0
+2026-11-01,Midlands,5300,Prior Year,3591.0
+2026-11-01,Midlands,6000,Prior Year,10057.0
+2026-11-01,Midlands,6100,Prior Year,4050.0
+2026-11-01,South East,4000,Prior Year,70578.0
+2026-11-01,South East,4100,Prior Year,49618.0
+2026-11-01,South East,4200,Prior Year,29717.0
+2026-11-01,South East,5000,Prior Year,47458.0
+2026-11-01,South East,5100,Prior Year,12672.0
+2026-11-01,South East,5200,Prior Year,8445.0
+2026-11-01,South East,5300,Prior Year,4516.0
+2026-11-01,South East,6000,Prior Year,13300.0
+2026-11-01,South East,6100,Prior Year,5400.0
+2026-12-01,Central,6000,Prior Year,48251.0
+2026-12-01,Central,6100,Prior Year,11000
+2026-12-01,Central,6200,Prior Year,9113.0
+2026-12-01,Central,6300,Prior Year,7162.0
+2026-12-01,Central,6400,Prior Year,6495.0
+2026-12-01,London,4000,Prior Year,123355.0
+2026-12-01,London,4100,Prior Year,92139.0
+2026-12-01,London,4200,Prior Year,53507.0
+2026-12-01,London,5000,Prior Year,84992.0
+2026-12-01,London,5100,Prior Year,22741.0
+2026-12-01,London,5200,Prior Year,13852.0
+2026-12-01,London,5300,Prior Year,8704.0
+2026-12-01,London,6000,Prior Year,22227.0
+2026-12-01,London,6100,Prior Year,9000.0
+2026-12-01,Midlands,4000,Prior Year,55492.0
+2026-12-01,Midlands,4100,Prior Year,40133.0
+2026-12-01,Midlands,4200,Prior Year,23409.0
+2026-12-01,Midlands,5000,Prior Year,37761.0
+2026-12-01,Midlands,5100,Prior Year,10358.0
+2026-12-01,Midlands,5200,Prior Year,6407.0
+2026-12-01,Midlands,5300,Prior Year,3673.0
+2026-12-01,Midlands,6000,Prior Year,9858.0
+2026-12-01,Midlands,6100,Prior Year,4050.0
+2026-12-01,South East,4000,Prior Year,71817.0
+2026-12-01,South East,4100,Prior Year,54560.0
+2026-12-01,South East,4200,Prior Year,29387.0
+2026-12-01,South East,5000,Prior Year,48757.0
+2026-12-01,South East,5100,Prior Year,13124.0
+2026-12-01,South East,5200,Prior Year,8438.0
+2026-12-01,South East,5300,Prior Year,4627.0
+2026-12-01,South East,6000,Prior Year,13084.0
+2026-12-01,South East,6100,Prior Year,5400.0
