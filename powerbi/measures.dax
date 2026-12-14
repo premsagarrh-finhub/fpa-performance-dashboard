@@ -1,0 +1,173 @@
+// =====================================================================
+// FP&A Performance Dashboard - DAX measures
+// Model: fact_financials, fact_operations -> dim_date, dim_account, dim_region (star schema)
+//
+// Sign convention: costs are stored as positive amounts; [Signed Amount] flips them using
+// dim_account[sign] so revenue is + and costs are -. That makes every variance read the same
+// way: a positive variance is ALWAYS favourable, for revenue and cost lines alike.
+//
+// How to load: Power BI Desktop > DAX query view > paste this whole file > Run.
+// Then click "Update model with changes" to save all measures into the _Measures table.
+// =====================================================================
+
+DEFINE
+
+// ---------- base ----------
+MEASURE _Measures[Signed Amount] =
+    SUMX ( fact_financials, fact_financials[amount] * RELATED ( dim_account[sign] ) )
+
+MEASURE _Measures[Actual] =
+    CALCULATE ( [Signed Amount], fact_financials[scenario] = "Actual" )
+
+MEASURE _Measures[Budget] =
+    CALCULATE ( [Signed Amount], fact_financials[scenario] = "Budget" )
+
+MEASURE _Measures[Forecast] =
+    CALCULATE ( [Signed Amount], fact_financials[scenario] = "Forecast" )
+
+MEASURE _Measures[Prior Year] =
+    CALCULATE ( [Signed Amount], fact_financials[scenario] = "Prior Year" )
+
+// Budget and PY only for months that have actuals, so comparisons are like-for-like
+MEASURE _Measures[Budget (actual months)] =
+    CALCULATE ( [Budget], KEEPFILTERS ( dim_date[is_actual] = 1 ) )
+
+MEASURE _Measures[Prior Year (actual months)] =
+    CALCULATE ( [Prior Year], KEEPFILTERS ( dim_date[is_actual] = 1 ) )
+
+// ---------- YTD (uses the marked date table) ----------
+MEASURE _Measures[Actual YTD] =
+    CALCULATE ( [Actual], DATESYTD ( dim_date[date] ) )
+
+MEASURE _Measures[Budget YTD] =
+    CALCULATE ( [Budget (actual months)], DATESYTD ( dim_date[date] ) )
+
+MEASURE _Measures[Prior Year YTD] =
+    CALCULATE ( [Prior Year (actual months)], DATESYTD ( dim_date[date] ) )
+
+// Full year, whatever month is selected
+MEASURE _Measures[FY Forecast] =
+    CALCULATE ( [Forecast], REMOVEFILTERS ( dim_date ) )
+
+MEASURE _Measures[FY Budget] =
+    CALCULATE ( [Budget], REMOVEFILTERS ( dim_date ) )
+
+MEASURE _Measures[FY Forecast vs Budget] =
+    [FY Forecast] - [FY Budget]
+
+// ---------- P&L lines ----------
+MEASURE _Measures[Revenue] =
+    CALCULATE ( [Actual YTD], dim_account[account_group] = "Revenue" )
+
+MEASURE _Measures[Revenue Budget] =
+    CALCULATE ( [Budget YTD], dim_account[account_group] = "Revenue" )
+
+MEASURE _Measures[Revenue PY] =
+    CALCULATE ( [Prior Year YTD], dim_account[account_group] = "Revenue" )
+
+MEASURE _Measures[Gross Profit] =
+    CALCULATE ( [Actual YTD], dim_account[account_group] IN { "Revenue", "Cost of sales" } )
+
+MEASURE _Measures[Gross Profit Budget] =
+    CALCULATE ( [Budget YTD], dim_account[account_group] IN { "Revenue", "Cost of sales" } )
+
+MEASURE _Measures[Gross Margin %] =
+    DIVIDE ( [Gross Profit], [Revenue] )
+
+MEASURE _Measures[Gross Margin % Budget] =
+    DIVIDE ( [Gross Profit Budget], [Revenue Budget] )
+
+MEASURE _Measures[EBITDA] =
+    CALCULATE ( [Actual YTD], REMOVEFILTERS ( dim_account ) )
+
+MEASURE _Measures[EBITDA Budget] =
+    CALCULATE ( [Budget YTD], REMOVEFILTERS ( dim_account ) )
+
+MEASURE _Measures[EBITDA PY] =
+    CALCULATE ( [Prior Year YTD], REMOVEFILTERS ( dim_account ) )
+
+MEASURE _Measures[EBITDA Margin %] =
+    DIVIDE ( [EBITDA], [Revenue] )
+
+MEASURE _Measures[FY EBITDA Forecast] =
+    CALCULATE ( [FY Forecast], REMOVEFILTERS ( dim_account ) )
+
+MEASURE _Measures[FY EBITDA Budget] =
+    CALCULATE ( [FY Budget], REMOVEFILTERS ( dim_account ) )
+
+// ---------- variances (positive = favourable) ----------
+MEASURE _Measures[Var vs Budget] =
+    [Actual YTD] - [Budget YTD]
+
+MEASURE _Measures[Var vs Budget %] =
+    DIVIDE ( [Var vs Budget], ABS ( [Budget YTD] ) )
+
+MEASURE _Measures[Var vs PY] =
+    [Actual YTD] - [Prior Year YTD]
+
+MEASURE _Measures[YoY %] =
+    DIVIDE ( [Var vs PY], ABS ( [Prior Year YTD] ) )
+
+MEASURE _Measures[GM pp vs Budget] =
+    [Gross Margin %] - [Gross Margin % Budget]
+
+// Display helpers for tables and cards
+MEASURE _Measures[Var Icon] =
+    SWITCH ( TRUE (), ISBLANK ( [Var vs Budget] ), BLANK (),
+             [Var vs Budget] > 0.5, "▲", [Var vs Budget] < -0.5, "▼", "●" )
+
+MEASURE _Measures[Var Colour] =        // use in Conditional formatting > Font colour > Field value
+    SWITCH ( TRUE (), [Var vs Budget] > 0.5, "#006C10", [Var vs Budget] < -0.5, "#B42324", "#666666" )
+
+// Cost lines shown as positive numbers in the P&L table (variance keeps the signed logic)
+MEASURE _Measures[Actual (display)] =
+    ABS ( [Actual YTD] )
+
+MEASURE _Measures[Budget (display)] =
+    ABS ( [Budget YTD] )
+
+// ---------- unit economics ----------
+MEASURE _Measures[Deliveries] =
+    CALCULATE ( SUM ( fact_operations[deliveries] ), fact_operations[scenario] = "Actual", DATESYTD ( dim_date[date] ) )
+
+MEASURE _Measures[Deliveries Budget] =
+    CALCULATE ( SUM ( fact_operations[deliveries] ), fact_operations[scenario] = "Budget",
+                KEEPFILTERS ( dim_date[is_actual] = 1 ), DATESYTD ( dim_date[date] ) )
+
+MEASURE _Measures[Courier & Parcel Revenue] =
+    CALCULATE ( [Revenue], dim_account[account_id] IN { "4000", "4100" } )
+
+MEASURE _Measures[Revenue per Delivery] =
+    DIVIDE ( [Courier & Parcel Revenue], [Deliveries] )
+
+// Fuel shared to courier and parcel deliveries by revenue mix (contract logistics carries its share)
+MEASURE _Measures[Fuel per Delivery] =
+    VAR Fuel = - CALCULATE ( [Actual YTD], dim_account[account_id] = "5100" )
+    VAR Share = DIVIDE ( [Courier & Parcel Revenue], [Revenue] )
+    RETURN DIVIDE ( Fuel * Share, [Deliveries] )
+
+MEASURE _Measures[On-time %] =
+    VAR T = CALCULATETABLE ( fact_operations, fact_operations[scenario] = "Actual", DATESYTD ( dim_date[date] ) )
+    RETURN DIVIDE ( SUMX ( T, fact_operations[deliveries] * fact_operations[on_time_pct] ),
+                    SUMX ( T, fact_operations[deliveries] ) )
+
+MEASURE _Measures[On-time Target] = 0.97
+
+// ---------- dynamic commentary (card / text box) ----------
+MEASURE _Measures[Headline] =
+    VAR v = [Revenue] - [Revenue Budget]
+    RETURN
+        "Revenue " & IF ( v >= 0, "ahead of", "behind" ) & " budget by "
+            & FORMAT ( ABS ( v ), "£#,##0" ) & " (" & FORMAT ( DIVIDE ( v, [Revenue Budget] ), "0.0%" ) & "). "
+            & "EBITDA " & FORMAT ( [EBITDA], "£#,##0" ) & ", "
+            & FORMAT ( [EBITDA] - [EBITDA Budget], "+£#,##0;-£#,##0" ) & " vs budget. "
+            & "FY forecast EBITDA " & FORMAT ( [FY EBITDA Forecast], "£#,##0" )
+            & " vs budget " & FORMAT ( [FY EBITDA Budget], "£#,##0" ) & "."
+
+// Quick check: with Nov 2026 selected and no other filters, these should return the values in BUILD_GUIDE.md
+EVALUATE
+    CALCULATETABLE (
+        ROW ( "Revenue", [Revenue], "EBITDA", [EBITDA], "EBITDA Budget", [EBITDA Budget],
+              "FY EBITDA Forecast", [FY EBITDA Forecast], "Deliveries", [Deliveries], "On-time %", [On-time %] ),
+        dim_date[date] = DATE ( 2026, 11, 1 )
+    )
