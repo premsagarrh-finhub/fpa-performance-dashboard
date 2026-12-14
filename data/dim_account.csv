@@ -1,0 +1,13 @@
+account_id,account_name,account_group,subgroup,sign,sort_order
+4000,Same-day courier,Revenue,Revenue,1,10
+4100,Next-day parcels,Revenue,Revenue,1,20
+4200,Contract logistics,Revenue,Revenue,1,30
+5000,Driver costs,Cost of sales,Direct costs,-1,40
+5100,Fuel,Cost of sales,Direct costs,-1,50
+5200,Vehicle leasing & maintenance,Cost of sales,Direct costs,-1,60
+5300,Subcontractors,Cost of sales,Direct costs,-1,70
+6000,Staff costs,Operating expenses,Overheads,-1,80
+6100,Premises,Operating expenses,Overheads,-1,90
+6200,Technology,Operating expenses,Overheads,-1,100
+6300,Marketing,Operating expenses,Overheads,-1,110
+6400,General & admin,Operating expenses,Overheads,-1,120

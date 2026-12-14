@@ -1,0 +1,142 @@
+date,region,scenario,deliveries,on_time_pct,drivers
+2026-01-01,London,Actual,14814,0.9742,28
+2026-01-01,Midlands,Actual,6525,0.964,13
+2026-01-01,South East,Actual,8912,0.9575,17
+2026-02-01,London,Actual,15366,0.9706,30
+2026-02-01,Midlands,Actual,6848,0.9717,13
+2026-02-01,South East,Actual,9016,0.9676,17
+2026-03-01,London,Actual,16212,0.9613,31
+2026-03-01,Midlands,Actual,7410,0.9669,14
+2026-03-01,South East,Actual,10078,0.9713,19
+2026-04-01,London,Actual,16348,0.9768,31
+2026-04-01,Midlands,Actual,6932,0.9669,13
+2026-04-01,South East,Actual,9372,0.9604,18
+2026-05-01,London,Actual,16204,0.9613,31
+2026-05-01,Midlands,Actual,7001,0.9676,13
+2026-05-01,South East,Actual,9903,0.9701,19
+2026-06-01,London,Actual,15825,0.9671,30
+2026-06-01,Midlands,Actual,7067,0.9717,14
+2026-06-01,South East,Actual,9961,0.9611,19
+2026-07-01,London,Actual,15745,0.9562,30
+2026-07-01,Midlands,Actual,6966,0.9542,13
+2026-07-01,South East,Actual,9730,0.9769,19
+2026-08-01,London,Actual,15719,0.9567,30
+2026-08-01,Midlands,Actual,6726,0.9581,13
+2026-08-01,South East,Actual,8850,0.9694,17
+2026-09-01,London,Actual,16286,0.9609,31
+2026-09-01,Midlands,Actual,7148,0.9707,14
+2026-09-01,South East,Actual,9671,0.9627,19
+2026-10-01,London,Actual,17921,0.9626,34
+2026-10-01,Midlands,Actual,7241,0.9781,14
+2026-10-01,South East,Actual,10350,0.9686,20
+2026-11-01,London,Actual,20780,0.9687,40
+2026-11-01,Midlands,Actual,8333,0.9598,16
+2026-11-01,South East,Actual,11862,0.9576,23
+2026-01-01,London,Budget,14728,0.9711,28
+2026-01-01,Midlands,Budget,6628,0.9702,13
+2026-01-01,South East,Budget,8837,0.9764,17
+2026-02-01,London,Budget,15219,0.9784,29
+2026-02-01,Midlands,Budget,6848,0.9774,13
+2026-02-01,South East,Budget,9131,0.9756,18
+2026-03-01,London,Budget,16364,0.9707,31
+2026-03-01,Midlands,Budget,7364,0.9794,14
+2026-03-01,South East,Budget,9819,0.9873,19
+2026-04-01,London,Budget,16037,0.9707,31
+2026-04-01,Midlands,Budget,7217,0.9876,14
+2026-04-01,South East,Budget,9622,0.9725,19
+2026-05-01,London,Budget,16364,0.9699,31
+2026-05-01,Midlands,Budget,7364,0.9779,14
+2026-05-01,South East,Budget,9819,0.9772,19
+2026-06-01,London,Budget,16364,0.972,31
+2026-06-01,Midlands,Budget,7364,0.9731,14
+2026-06-01,South East,Budget,9819,0.965,19
+2026-07-01,London,Budget,16037,0.9742,31
+2026-07-01,Midlands,Budget,7217,0.9767,14
+2026-07-01,South East,Budget,9622,0.9788,19
+2026-08-01,London,Budget,15383,0.9721,30
+2026-08-01,Midlands,Budget,6922,0.9752,13
+2026-08-01,South East,Budget,9230,0.9771,18
+2026-09-01,London,Budget,16692,0.9732,32
+2026-09-01,Midlands,Budget,7511,0.9705,14
+2026-09-01,South East,Budget,10015,0.9723,19
+2026-10-01,London,Budget,17183,0.9761,33
+2026-10-01,Midlands,Budget,7732,0.9682,15
+2026-10-01,South East,Budget,10310,0.9657,20
+2026-11-01,London,Budget,19965,0.972,38
+2026-11-01,Midlands,Budget,8984,0.9694,17
+2026-11-01,South East,Budget,11979,0.9632,23
+2026-12-01,London,Budget,21274,0.9599,41
+2026-12-01,Midlands,Budget,9573,0.9754,18
+2026-12-01,South East,Budget,12764,0.9679,25
+2026-01-01,London,Forecast,14814,0.9742,28
+2026-01-01,Midlands,Forecast,6525,0.964,13
+2026-01-01,South East,Forecast,8912,0.9575,17
+2026-02-01,London,Forecast,15366,0.9706,30
+2026-02-01,Midlands,Forecast,6848,0.9717,13
+2026-02-01,South East,Forecast,9016,0.9676,17
+2026-03-01,London,Forecast,16212,0.9613,31
+2026-03-01,Midlands,Forecast,7410,0.9669,14
+2026-03-01,South East,Forecast,10078,0.9713,19
+2026-04-01,London,Forecast,16348,0.9768,31
+2026-04-01,Midlands,Forecast,6932,0.9669,13
+2026-04-01,South East,Forecast,9372,0.9604,18
+2026-05-01,London,Forecast,16204,0.9613,31
+2026-05-01,Midlands,Forecast,7001,0.9676,13
+2026-05-01,South East,Forecast,9903,0.9701,19
+2026-06-01,London,Forecast,15825,0.9671,30
+2026-06-01,Midlands,Forecast,7067,0.9717,14
+2026-06-01,South East,Forecast,9961,0.9611,19
+2026-07-01,London,Forecast,15745,0.9562,30
+2026-07-01,Midlands,Forecast,6966,0.9542,13
+2026-07-01,South East,Forecast,9730,0.9769,19
+2026-08-01,London,Forecast,15719,0.9567,30
+2026-08-01,Midlands,Forecast,6726,0.9581,13
+2026-08-01,South East,Forecast,8850,0.9694,17
+2026-09-01,London,Forecast,16286,0.9609,31
+2026-09-01,Midlands,Forecast,7148,0.9707,14
+2026-09-01,South East,Forecast,9671,0.9627,19
+2026-10-01,London,Forecast,17921,0.9626,34
+2026-10-01,Midlands,Forecast,7241,0.9781,14
+2026-10-01,South East,Forecast,10350,0.9686,20
+2026-11-01,London,Forecast,20780,0.9687,40
+2026-11-01,Midlands,Forecast,8333,0.9598,16
+2026-11-01,South East,Forecast,11862,0.9576,23
+2026-12-01,London,Forecast,21274,0.96,41
+2026-12-01,Midlands,Forecast,9158,0.9395,18
+2026-12-01,South East,Forecast,12764,0.954,25
+2026-01-01,London,Prior Year,13217,0.9669,25
+2026-01-01,Midlands,Prior Year,5718,0.9601,11
+2026-01-01,South East,Prior Year,7852,0.9616,15
+2026-02-01,London,Prior Year,13400,0.9675,26
+2026-02-01,Midlands,Prior Year,6061,0.9724,12
+2026-02-01,South East,Prior Year,8066,0.9597,16
+2026-03-01,London,Prior Year,14563,0.9747,28
+2026-03-01,Midlands,Prior Year,6592,0.9667,13
+2026-03-01,South East,Prior Year,8415,0.9737,16
+2026-04-01,London,Prior Year,14680,0.972,28
+2026-04-01,Midlands,Prior Year,6690,0.9575,13
+2026-04-01,South East,Prior Year,8432,0.9699,16
+2026-05-01,London,Prior Year,14514,0.9708,28
+2026-05-01,Midlands,Prior Year,6464,0.9848,12
+2026-05-01,South East,Prior Year,8593,0.9638,17
+2026-06-01,London,Prior Year,14835,0.9641,29
+2026-06-01,Midlands,Prior Year,6662,0.9772,13
+2026-06-01,South East,Prior Year,8952,0.9648,17
+2026-07-01,London,Prior Year,13978,0.977,27
+2026-07-01,Midlands,Prior Year,6324,0.9602,12
+2026-07-01,South East,Prior Year,8369,0.9814,16
+2026-08-01,London,Prior Year,13845,0.9676,27
+2026-08-01,Midlands,Prior Year,6249,0.9731,12
+2026-08-01,South East,Prior Year,8022,0.9696,15
+2026-09-01,London,Prior Year,14804,0.9717,28
+2026-09-01,Midlands,Prior Year,6718,0.9642,13
+2026-09-01,South East,Prior Year,9232,0.9473,18
+2026-10-01,London,Prior Year,15408,0.9586,30
+2026-10-01,Midlands,Prior Year,6940,0.976,13
+2026-10-01,South East,Prior Year,9424,0.9663,18
+2026-11-01,London,Prior Year,17820,0.9525,34
+2026-11-01,Midlands,Prior Year,7875,0.956,15
+2026-11-01,South East,Prior Year,10537,0.9467,20
+2026-12-01,London,Prior Year,19138,0.9495,37
+2026-12-01,Midlands,Prior Year,8434,0.9411,16
+2026-12-01,South East,Prior Year,11264,0.9536,22
